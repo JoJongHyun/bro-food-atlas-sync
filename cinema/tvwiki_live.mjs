@@ -179,13 +179,14 @@ export async function latestTitles(preferred){
   })().finally(()=>{listingCache.pending=null});
   return listingCache.pending;
 }
-export async function latestEpisodes(route,work,preferred){
+export async function latestEpisodes(route,work,preferred,detailEpisode=""){
   if(!["drama","ent"].includes(route)||!/^\d{1,12}$/.test(String(work)))throw Error("Invalid public episode lookup");
-  const key=route+":"+work;
+  const key=route+":"+work+":"+detailEpisode;
   const prev=episodeCache.get(key),now=Date.now();
   if(prev&&now<prev.until)return prev.value;
   const host=await currentHost(preferred);
-  const data=await boundedFetch("https://"+host+"/"+route+"/"+work);
+  if(detailEpisode && !/^\d{1,12}$/.test(String(detailEpisode)))throw Error("Invalid episode identifier");
+  const data=await boundedFetch("https://"+host+"/"+route+"/"+work+(detailEpisode?"/"+detailEpisode:""));
   if(data.host!==host)throw Error("Episode source host mismatch");
   const episodes=episodeItems(data.html,route,String(work),host);
   const value={host,checkedAt:new Date().toISOString(),route,work,episodes};
