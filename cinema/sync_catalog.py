@@ -25,6 +25,7 @@ import urllib.parse
 import urllib.request
 
 from sync_tvwiki_kor import sync_kr_movies
+import tvwiki_source as source
 from sync_tvwiki_ent import sync_ent_catalog
 from sync_tvwiki_recent import sync_recent_boards
 from sync_tvwiki_episodes import sync_drama_episodes, sync_ent_episodes
@@ -252,52 +253,44 @@ def read_tvmaze_episodes(show_id, today):
 
 
 def migrate_tvwiki_hosts(catalog):
-    """Preserve all existing works, episode numbers and media metadata when
-    the public TVWiki index links change hostname. Never synthesize paths.
+    """Repoint existing verified public work and episode URLs to the live
+    index domain, without discarding any titles, episode IDs or user fields.
+    Do not invent media streams, paths, or unverified work URLs.
     """
-    replaced = 0
-    prefix_old = ("https://tvwiki59.net/", "https://tvwiki60.net/")
-    prefix_new = "https://tvwiki61.net/"
-
-    def canonical(value):
-        if not isinstance(value, str):
-            return value
-        for old in prefix_old:
-            if value.startswith(old):
-                return prefix_new + value[len(old):]
-        return value
-
+    active = source.current_host()
+    changed = 0
     for item in catalog.get("items", []):
         if not isinstance(item, dict):
             continue
         old_page = item.get("tvwikiPage")
         for key in ("tvwikiPage", "sourceUrl", "tvwikiEpisodeLastPage", "poster"):
-            old = item.get(key)
-            new = canonical(old)
-            if new != old:
-                item[key] = new
-                replaced += 1
+            value = item.get(key)
+            if not isinstance(value, str):
+                continue
+            new_value = source.canonical_link(value, host=active) or source.canonical_asset(value, host=active)
+            if value != new_value:
+                item[key] = new_value
+                changed += 1
         for episode in item.get("episodes") or []:
             if not isinstance(episode, dict):
                 continue
-            old = episode.get("pageUrl")
-            new = canonical(old)
-            if new != old:
-                episode["pageUrl"] = new
-                replaced += 1
+            value = episode.get("pageUrl")
+            new_value = source.canonical_link(value, host=active) if isinstance(value, str) else ""
+            if new_value and value != new_value:
+                episode["pageUrl"] = new_value
+                changed += 1
         if old_page != item.get("tvwikiPage") and item.get("category") in ("드라마", "예능"):
-            # A newly migrated host should be checked against the current
-            # public episode list rather than waiting for the old scan TTL.
             item["tvwikiEpisodeCheckedAt"] = ""
     for key in ("tvwikiKorSync", "tvwikiEntSync"):
         state = catalog.get(key)
         if isinstance(state, dict):
-            value = state.get("source")
-            new = canonical(value)
-            if value != new:
+            old = state.get("source")
+            new = source.canonical_asset(old, host=active)
+            if old != new:
                 state["source"] = new
-                replaced += 1
-    return replaced
+                changed += 1
+    catalog["tvwikiSourceHost"] = active
+    return changed
 
 
 def sync(catalog, today):
@@ -315,6 +308,9 @@ def sync(catalog, today):
         if isinstance(item, dict):
             item.pop("officialLinks", None)
 
+    # A HTTP 200 response on an old TVWiki domain is not proof it is current.
+    # Discover the domain from the live title links before editing the catalog.
+    live_host = source.discover_host(previous=catalog.get("tvwikiSourceHost"))
     migrated_links = migrate_tvwiki_hosts(catalog)
     stamp = utc_now().isoformat(timespec="seconds")
     kr = sync_kr_movies(catalog, timestamp=stamp)
@@ -345,7 +341,7 @@ def sync(catalog, today):
                    "TVWiki public drama list", "TVWiki public drama episode index",
                    "TVWiki public entertainment list", "TVWiki public entertainment episode index"],
         "newTitles": new_titles,
-        "tvwikiHost": "tvwiki61.net",
+        "tvwikiHost": live_host,
         "migratedLinks": migrated_links,
         "newEpisodes": int(episodes.get("newEpisodes") or 0) + int(entertainment_episodes.get("newEpisodes") or 0),
         "newDramaEpisodes": int(episodes.get("newEpisodes") or 0),
@@ -373,7 +369,7 @@ def sync(catalog, today):
     catalog["autoSyncHistory"] = [summary] + history[:23]
     catalog["autoSync"] = summary
     catalog["updatedAt"] = stamp
-    LOG.info("TVWiki link migration: %s old-host references moved to tvwiki61.net", migrated_links)
+    LOG.info("TVWiki link migration: %s references moved to %s", migrated_links, live_host)
     LOG.info("New titles %s, TVWiki episodes +%s (drama +%s, entertainment +%s), episode detail pages drama %s + entertainment %s, status %s",
              new_titles, summary["newEpisodes"], summary["newDramaEpisodes"],
              summary["newEntertainmentEpisodes"], episodes.get("detailPagesChecked"),
