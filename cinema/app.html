@@ -581,9 +581,10 @@ async function refreshLiveTitles(){
       const newer=byId.get(selected.id);
       if(newer){selected=newer;renderEpisodeChoices(newer)}
     }
+    $("cinemaSyncInfo").textContent=$("cinemaSyncInfo").textContent.replace(/^TV위키 \([^)]+\)/,"TV위키 ("+tvwikiActiveHost+")");
     const stamp=new Date(live.checkedAt).toLocaleString("ko-KR",{
       timeZone:"Asia/Seoul",hour:"2-digit",minute:"2-digit"});
-    $("cinemaSyncInfo").textContent+=" · 실시간 신규 작품 확인 "+stamp+(added?" · 추가 "+added+"편":"");
+    $("cinemaSyncInfo").textContent+=" · 실시간 신규 작품 확인 정상 "+stamp+(added?" · 추가 "+added+"편":"");
   }catch(error){
     console.warn("Live title check failed; preserved verified catalog",error);
     $("cinemaSyncInfo").textContent+=" · 실시간 작품 조회 제한";
@@ -1046,6 +1047,9 @@ document.addEventListener("visibilitychange",()=>{
   }
 });
 setInterval(()=>{if(document.visibilityState==="visible"){cinemaLastVisibilityCheck=Date.now();sync()}},5*60*1000);
+setInterval(()=>{if(document.visibilityState==="visible"&&dlg.open&&selected&&["드라마","예능"].includes(selected.category)){
+  void refreshLiveEpisodes(selected);
+}},15*60*1000);
 </script>
 <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.6.15/dist/hls.min.js"></script>
 <script defer src="https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1"></script>
