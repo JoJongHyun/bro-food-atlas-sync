@@ -52,12 +52,12 @@ function dominantHost(html,route){
   const winner=[...counts].sort((a,b)=>b[1]-a[1])[0];
   return winner[1]>=10 && winner[1]/hosts.length>=.8?winner[0]:"";
 }
-async function boundedFetch(url){
+async function boundedFetch(url,timeoutMs=15000){
   let next=new URL(url);
   for(let redirects=0;redirects<4;redirects++){
     if(next.protocol!=="https:"||!HOST_RE.test(next.hostname)||next.username||next.password||next.port)
       throw Error("Public metadata hostname not allowed");
-    const r=await fetch(next.href,{redirect:"manual",signal:AbortSignal.timeout(15_000),headers:{
+    const r=await fetch(next.href,{redirect:"manual",signal:AbortSignal.timeout(timeoutMs),headers:{
       "Accept":"text/html,application/xhtml+xml",
       "User-Agent":"BRO-CINEMA-PublicMetadata/2.0"
     }});
@@ -82,28 +82,58 @@ async function boundedFetch(url){
   }
   throw Error("Too many metadata redirects");
 }
+function hostProbeCandidates(preferred){
+  // A hostname is a discovery candidate, not a trusted video address.
+  // Actual adoption requires a matching live public title index.
+  const seen=new Set(),ordered=[];
+  function add(host){
+    if(HOST_RE.test(host||"")&&!seen.has(host)){seen.add(host);ordered.push(host)}
+  }
+  for(const host of [preferred,hostCache.value,"tvwiki61.net","tvwiki60.net"])add(host);
+  const latest=Math.max(...ordered.map(host=>Number(/tvwiki(\d+)\.net/.exec(host)?.[1]||0)));
+  for(let n=latest+1;n<=Math.min(999,latest+24);n++)add("tvwiki"+n+".net");
+  return ordered;
+}
+async function verifyHost(probeHost){
+  const probe=await boundedFetch("https://"+probeHost+"/movie?sst=subidx&page=1",6000);
+  const found=dominantHost(probe.html,"movie");
+  if(!found)throw Error("Unverifiable movie index host");
+  const verified=await boundedFetch("https://"+found+"/movie?sst=subidx&page=1",9000);
+  if(verified.host!==found||dominantHost(verified.html,"movie")!==found)
+    throw Error("Live public title index did not verify host");
+  return found;
+}
 async function currentHost(preferred){
   if(hostCache.value&&Date.now()<hostCache.until)return hostCache.value;
-  const attempts=[preferred,hostCache.value,"tvwiki61.net"];
-  const seen=new Set();
-  for(const host of attempts){
-    if(!HOST_RE.test(host||"")||seen.has(host))continue;
-    seen.add(host);
+  const candidates=hostProbeCandidates(preferred);
+  const seedCount=Math.min(candidates.length,new Set([preferred,hostCache.value,"tvwiki61.net","tvwiki60.net"].filter(x=>HOST_RE.test(x||""))).size);
+  // Previously confirmed sources are checked first, before any look-ahead.
+  for(const candidate of candidates.slice(0,seedCount)){
     try{
-      const probe=await boundedFetch("https://"+host+"/movie?sst=subidx&page=1");
-      const found=dominantHost(probe.html,"movie");
-      if(!found)continue;
-      const verification=await boundedFetch("https://"+found+"/movie?sst=subidx&page=1");
-      if(verification.host!==found||dominantHost(verification.html,"movie")!==found)continue;
-      hostCache.value=found;
-      hostCache.until=Date.now()+TLT_MS;
+      const found=await verifyHost(candidate);
+      hostCache.value=found;hostCache.until=Date.now()+TLT_MS;
       return found;
-    }catch(e){
-      if(/HTTP 40[13]|HTTP 429/.test(String(e)))break;
+    }catch(error){
+      if(/HTTP 40[13]|HTTP 429/.test(String(error)))throw Error("Source refused public metadata request");
     }
   }
-  throw Error("Current TVWiki metadata domain could not be verified");
+  // If older domains have disappeared, inspect a bounded set of candidate
+  // successors. Verify public list links before switching, never guess URLs.
+  for(let i=seedCount;i<candidates.length;i+=4){
+    const chunk=candidates.slice(i,i+4);
+    const results=await Promise.allSettled(chunk.map(verifyHost));
+    for(const result of results){
+      if(result.status==="fulfilled"){
+        hostCache.value=result.value;hostCache.until=Date.now()+TLT_MS;
+        return result.value;
+      }
+      if(/HTTP 40[13]|HTTP 429/.test(String(result.reason)))
+        throw Error("Source refused public metadata request");
+    }
+  }
+  throw Error("Current TVWiki hostname could not be verified; preserving prior catalog");
 }
+
 function indexItems(html,route,host){
   const section=listSection(html),items=[],seen=new Set();
   const rex=/<div\s+class=["']box["'][^>]*>([\s\S]*?)<\/div>/gi;
@@ -194,4 +224,4 @@ export async function latestEpisodes(route,work,preferred,detailEpisode=""){
   episodeCache.set(key,{value,until:Date.now()+EP_TTL_MS});
   return value;
 }
-export const tvwikiSourceTesting={pathParts,dominantHost,indexItems,episodeItems,decodeHTML};
+export const tvwikiSourceTesting={pathParts,dominantHost,indexItems,episodeItems,decodeHTML,hostProbeCandidates};
