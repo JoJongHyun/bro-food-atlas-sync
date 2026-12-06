@@ -4,6 +4,7 @@ import {readFile} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 import {promisify} from 'node:util';
+import {latestTitles,latestEpisodes} from './tvwiki_live.mjs';
 
 const directory = path.dirname(fileURLToPath(import.meta.url));
 const scrypt = promisify(scryptCallback);
@@ -364,6 +365,52 @@ async function handler(req, res) {
   }
   if (method === 'GET' && /^\/icons\/icon-(?:192|512)\.png$/.test(route)) {
     await staticFile(res, route.slice(1), 'image/png'); return;
+  }
+  // Live public title and episode indexes remain readable ONLY after login.
+  // They supplement persisted GitHub metadata when scheduled jobs are delayed.
+  if (method === 'GET' && route === '/api/live-titles') {
+    if (!authenticated) {restricted(res);return;}
+    try{
+      const blob=await freshCatalog();
+      const snapshot=blob?JSON.parse(blob.toString('utf8')):null;
+      const preferred=snapshot?.tvwikiSourceHost || process.env.TVWIKI_SOURCE_HOST || '';
+      const live=await latestTitles(preferred);
+      json(res,200,live,{'Set-Cookie':newCookie('user')});
+    }catch(error){
+      console.warn('Live public title lookup unavailable:',error?.message);
+      json(res,503,{ok:false,error:'원본 신규 작품 조회가 일시적으로 제한됐습니다.'});
+    }
+    return;
+  }
+  if (method === 'GET' && route === '/api/live-episodes') {
+    if (!authenticated) {restricted(res);return;}
+    const type=url.searchParams.get('route');
+    const id=url.searchParams.get('work');
+    if (!['drama','ent'].includes(type)||!/^[0-9]{1,12}$/.test(id||'')) {
+      json(res,400,{ok:false,error:'회차 조회 대상이 올바르지 않습니다.'});return;
+    }
+    try{
+      const data=await freshCatalog()||await readFile(path.join(directory,'catalog.json'));
+      const catalog=JSON.parse(data.toString('utf8'));
+      const allowedCategory=type==='drama'?'드라마':'예능';
+      const found=(catalog.items||[]).find(item=>{
+        if(item.category!==allowedCategory)return false;
+        const matches=/^https:\/\/tvwiki[1-9][0-9]{0,2}\.net\/(drama|ent)\/([0-9]+)(?:\/([0-9]+))?$/.exec(String(item.tvwikiPage||''));
+        return matches&&matches[1]===type&&matches[2]===id;
+      });
+      if(!found){json(res,404,{ok:false,error:'등록된 작품을 찾을 수 없습니다.'});return;}
+      let details=String(found.tvwikiPage||'').match(/\/(?:drama|ent)\/\d+\/(\d+)$/)?.[1]||'';
+      if(!details){
+        const linked=(found.episodes||[]).filter(e=>Number.isInteger(e?.number)).sort((a,b)=>b.number-a.number)[0];
+        details=String(linked?.pageUrl||'').match(/\/(?:drama|ent)\/\d+\/(\d+)$/)?.[1]||'';
+      }
+      const current=await latestEpisodes(type,id,catalog.tvwikiSourceHost||process.env.TVWIKI_SOURCE_HOST||'',details);
+      json(res,200,{ok:true,...current},{'Set-Cookie':newCookie('user')});
+    }catch(error){
+      console.warn('Live episode metadata unavailable:',type,id,error?.message);
+      json(res,503,{ok:false,error:'해당 작품의 최신 회차 확인이 일시적으로 제한됐습니다.'});
+    }
+    return;
   }
   if (method === 'GET' && (route === '/catalog.json' || route === '/api/data')) {
     if (!authenticated) {restricted(res);return;}
