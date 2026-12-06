@@ -541,6 +541,93 @@ function normalize(o){
   }
 if(!o||!validCats.has(o.category)||typeof o.title!=="string"||!o.title.trim())return null;return{id:String(o.id||o.title).slice(0,90),category:o.category,title:o.title.slice(0,180),year:String(o.year||"").slice(0,16),hls:validUrl(o.hls)?o.hls:"",embedUrl:verifyMediaURL(o.embedUrl)?.kind==="embed"?o.embedUrl:"",poster:validUrl(o.poster)?o.poster:"",description:String(o.description||"").slice(0,350),tvwikiRank:Number.isInteger(o.tvwikiRank)&&o.tvwikiRank>=0?o.tvwikiRank:null,tvwikiPageStatus:o.tvwikiPageStatus==="listing"?"listing":o.tvwikiPageStatus==="episode"?"episode":"",sourceUrl:validUrl(o.sourceUrl)?o.sourceUrl:"",releaseAt:typeof o.releaseAt==="string"&&!Number.isNaN(Date.parse(o.releaseAt))?o.releaseAt:"",releaseDate:validReleaseDate(o.releaseDate||o.premiereDate),tvwikiPage:validTvwikiPage(o.tvwikiPage)?o.tvwikiPage:"",tvmazeId:Number.isInteger(o.tvmazeId)?o.tvmazeId:null,officialEpisodes:Array.isArray(o.officialEpisodes)?o.officialEpisodes.filter(x=>x&&Number.isInteger(x.number)&&Number.isInteger(x.season)&&x.number>0&&x.season>0&&validOfficialEpisodeURL(x.url)).slice(0,200).map(x=>({number:x.number,season:x.season,label:String(x.label||x.number+"화").slice(0,60),airdate:String(x.airdate||"").slice(0,10),url:x.url,mediaUrl:verifyMediaURL(x.mediaUrl)?.url||""})):[],episodes:Array.isArray(o.episodes)?o.episodes.filter(x=>x&&Number.isInteger(x.number)&&x.number>0&&x.number<10000&&validUrl(x.pageUrl)).slice(-400).map(x=>({number:x.number,label:String(x.label||x.number+"화").slice(0,80),pageUrl:x.pageUrl,mediaUrl:verifyMediaURL(x.mediaUrl)?.url||""})):[]};}
 let visibleCatalogCount=60;
+
+let liveTitleLastAttempt=0,liveTitleBusy=false;
+async function refreshLiveTitles(){
+  // GitHub cron can be delayed. Direct server-side metadata check is a
+  // fallback, never a source of guessed episodes or stream URLs.
+  const now=Date.now();
+  if(liveTitleBusy||now-liveTitleLastAttempt<10*60*1000)return;
+  liveTitleLastAttempt=now;liveTitleBusy=true;
+  try{
+    const response=await fetch("/api/live-titles",{cache:"no-store",credentials:"same-origin"});
+    if(!response.ok)throw Error("TVWiki live title check "+response.status);
+    const live=await response.json();
+    if(!Array.isArray(live.items)||!TVWIKI_HOST_RE.test(live.host||""))throw Error("Invalid live metadata");
+    const hostChanged=tvwikiActiveHost!==live.host;
+    tvwikiActiveHost=live.host;
+    if(hostChanged){
+      items=items.map(item=>({...item,
+        tvwikiPage:canonicalTvwikiLink(item.tvwikiPage),
+        sourceUrl:canonicalTvwikiLink(item.sourceUrl),
+        episodes:Array.isArray(item.episodes)?item.episodes.map(e=>({...e,pageUrl:canonicalTvwikiLink(e.pageUrl)})):[]}));
+    }
+    const byId=new Map(items.map(item=>[item.id,item]));
+    let added=0;
+    for(const raw of live.items){
+      const incoming=normalize(raw);
+      if(!incoming||!validTvwikiPage(incoming.tvwikiPage))continue;
+      const prior=byId.get(incoming.id);
+      if(!prior){byId.set(incoming.id,incoming);added++}
+      else byId.set(incoming.id,{...prior,
+        title:incoming.title,tvwikiPage:incoming.tvwikiPage,
+        sourceUrl:incoming.sourceUrl,tvwikiPageStatus:incoming.tvwikiPageStatus,
+        tvwikiRank:incoming.tvwikiRank,poster:incoming.poster||prior.poster});
+    }
+    items=[...byId.values()];
+    seedItems=items;
+    render();
+    if(dlg.open&&selected){
+      const newer=byId.get(selected.id);
+      if(newer){selected=newer;renderEpisodeChoices(newer)}
+    }
+    const stamp=new Date(live.checkedAt).toLocaleString("ko-KR",{
+      timeZone:"Asia/Seoul",hour:"2-digit",minute:"2-digit"});
+    $("cinemaSyncInfo").textContent+=" · 실시간 신규 작품 확인 "+stamp+(added?" · 추가 "+added+"편":"");
+  }catch(error){
+    console.warn("Live title check failed; preserved verified catalog",error);
+    $("cinemaSyncInfo").textContent+=" · 실시간 작품 조회 제한";
+  }finally{liveTitleBusy=false}
+}
+async function refreshLiveEpisodes(item){
+  if(!["드라마","예능"].includes(item.category))return;
+  const url=item.tvwikiPage||item.episodes?.find(e=>validTvwikiPage(e.pageUrl))?.pageUrl||"";
+  if(!validTvwikiPage(url))return;
+  let u;try{u=new URL(url)}catch{return}
+  const m=/^\/(drama|ent)\/(\d+)(?:\/\d+)?$/.exec(u.pathname);
+  if(!m)return;
+  const route=m[1],work=m[2];
+  try{
+    const qs=new URLSearchParams({route,work});
+    const response=await fetch("/api/live-episodes?"+qs,{cache:"no-store",credentials:"same-origin"});
+    if(!response.ok)throw Error("Live episode HTTP "+response.status);
+    const data=await response.json();
+    if(!Array.isArray(data.episodes)||!TVWIKI_HOST_RE.test(data.host||""))throw Error("Invalid episode metadata");
+    tvwikiActiveHost=data.host;
+    const active=items.find(x=>x.id===item.id)||item;
+    const combined=new Map((active.episodes||[]).filter(e=>Number.isInteger(e.number)).map(e=>[e.number,e]));
+    let additions=0;
+    for(const ep of data.episodes){
+      if(!Number.isInteger(ep.number)||ep.number<1||ep.number>9999||!validTvwikiPage(ep.pageUrl))continue;
+      if(!combined.has(ep.number))additions++;
+      combined.set(ep.number,{...(combined.get(ep.number)||{}),number:ep.number,
+        label:String(ep.label||ep.number+"화").slice(0,70),
+        pageUrl:canonicalTvwikiLink(ep.pageUrl)});
+    }
+    active.episodes=[...combined.values()].sort((a,b)=>a.number-b.number).slice(-400);
+    active.tvwikiPage=canonicalTvwikiLink(active.tvwikiPage);
+    if(selected?.id===active.id&&dlg.open){
+      selected=active;renderEpisodeChoices(active);
+      $("tvwikiViewer").hidden=!(active.episodes.length||validTvwikiPage(active.tvwikiPage));
+      $("episodeConnectionNote").textContent+=" · 방금 최신 회차 확인"+(additions?" · 신규 "+additions+"화":"");
+    }
+  }catch(error){
+    console.warn("Live episode check unavailable; preserving previous entries",error);
+    if(selected?.id===item.id&&dlg.open){
+      $("episodeConnectionNote").textContent+=" · 실시간 확인 일시 제한";
+    }
+  }
+}
 function render(){
   const q=$("search").value.trim().toLocaleLowerCase("ko");
   const filtered=items.filter(item=>(cat==="즐겨찾기"?favorites.has(favKey(item)):item.category===cat)&&item.title.toLocaleLowerCase("ko").includes(q)).sort(sortNewest);
@@ -618,6 +705,7 @@ $("status").title=(epSync.reason||entEpisodeSync.reason)
   ?"TV위키 원본 응답 제한: "+(epSync.reason||entEpisodeSync.reason)
   :"신규 작품과 실제 회차 링크를 자동 대조한 마지막 완료 시각입니다. 원본이 차단한 영상 파일을 추출하지 않습니다.";
 render();
+void refreshLiveTitles();
 if(dlg.open&&selected&&["드라마","예능"].includes(selected.category)){
   const current=items.find(it=>it.id===selected.id);
   if(current){
@@ -858,6 +946,7 @@ function showMissing(item){
     const first=choices.find(e=>e.url===stored)||choices.find(e=>e.kind==="linked")||choices[0];
     setTvwikiEpisode(item,first.url,first.label);
   }
+  void refreshLiveEpisodes(item);
 }
 function cleanup(){
   resetEpisodeMedia();activeEpisodePage="";
