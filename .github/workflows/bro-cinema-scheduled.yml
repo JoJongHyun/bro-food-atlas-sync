@@ -37,10 +37,12 @@ jobs:
           python-version: '3.12'
 
       - name: Validate updater
-        run: python -m py_compile cinema/sync_catalog.py cinema/sync_tvwiki_kor.py cinema/sync_tvwiki_recent.py cinema/sync_tvwiki_episodes.py cinema/sync_tvwiki_ent.py
+        run: python -m py_compile cinema/sync_catalog.py cinema/sync_tvwiki_kor.py cinema/sync_tvwiki_recent.py cinema/sync_tvwiki_episodes.py cinema/sync_tvwiki_ent.py cinema/tvwiki_source.py
 
-      - name: Verify public episode parser
-        run: python cinema/test_sync_tvwiki_episodes.py
+      - name: Verify public episode parser and dynamic hostname rotation
+        run: |
+          python cinema/test_sync_tvwiki_episodes.py
+          python cinema/test_tvwiki_source.py
       - name: Auto-sync TVWiki new titles and drama episode links
         run: python cinema/sync_catalog.py --catalog cinema/catalog.json
 
@@ -58,3 +60,17 @@ jobs:
           git commit -m 'Auto-sync BRO CINEMA catalog (independent hourly schedule)'
           git pull --rebase origin bro-cinema-standalone
           git push origin HEAD:bro-cinema-standalone
+
+      - name: Report source health as failed when metadata synchronization is broken
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("cinema/catalog.json").read_text(encoding="utf-8"))
+          status=c.get("autoSync",{}).get("status")
+          host=c.get("tvwikiSourceHost")
+          print("BRO CINEMA source health:", status, "host:", host)
+          if status != "ok":
+              raise SystemExit("TVWiki metadata sync is incomplete; workflow must not report a false success")
+          PY
