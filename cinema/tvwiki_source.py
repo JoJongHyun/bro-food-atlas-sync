@@ -209,7 +209,7 @@ def get_detail(value, route):
     url = canonical_link(value, route=route, host=current_host())
     if not url:
         raise ValueError("Unrecognized TVWiki detail URL")
-    body, final_host = _download(url, route)
+    body, final_host = _download(url, route, timeout=9)
     if final_host != current_host():
         raise ValueError("TVWiki hostname changed during detail scan")
     return body
