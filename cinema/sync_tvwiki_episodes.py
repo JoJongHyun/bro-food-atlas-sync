@@ -130,6 +130,8 @@ def sync_episodes_for_category(catalog, category, route, timestamp=None):
         scan_queue += remaining[:MAX_SCANS - len(scan_queue)]
     inspected = changed = new_count = errors = skipped_unstructured = 0
     refusal = ""
+    consecutive_errors = 0
+    stalled = False
     for _, _, item, url, work_id in scan_queue:
         if inspected:
             time.sleep(MIN_GAP_SECONDS)
@@ -142,8 +144,14 @@ def sync_episodes_for_category(catalog, category, route, timestamp=None):
             break
         except (urllib.error.URLError, TimeoutError, OSError, ValueError, RuntimeError) as exc:
             errors += 1
+            consecutive_errors += 1
             LOG.warning("TVWiki episode index unavailable for %s: %s", item.get("title"), exc)
+            if consecutive_errors >= 6:
+                stalled = True
+                LOG.warning("Stopping episode scans after six consecutive source failures; existing links preserved")
+                break
             continue
+        consecutive_errors = 0
         inspected += 1
         item["tvwikiEpisodeCheckedAt"] = stamp
         item["tvwikiEpisodeLastPage"] = url
@@ -171,14 +179,14 @@ def sync_episodes_for_category(catalog, category, route, timestamp=None):
             LOG.info("TVWiki %s %s: %s total verified episodes, +%s new",
                      category, item.get("title"), len(item["episodes"]), len(set(combined) - before))
     result = {
-        "status": "blocked" if refusal else "partial" if errors else "ok",
+        "status": "blocked" if refusal else "partial" if (errors or stalled) else "ok",
         "checkedAt": stamp, "detailPagesChecked": inspected,
         "titlesWithEpisodeChanges": changed,
         "newEpisodes": new_count,
         "episodeScanQueue": max(0, len(eligible) - inspected),
         "parseWithoutEpisodeList": skipped_unstructured,
         "fetchErrors": errors,
-        "reason": refusal,
+        "reason": refusal or ("Consecutive metadata detail failures" if stalled else ""),
         "note": "Public TVWiki program episode links are checked; no media files or DRM bypass."
     }
     catalog["tvwikiEntEpisodeSync" if category == "예능" else "tvwikiEpisodeSync"] = result
