@@ -27,7 +27,7 @@ ANCHOR_RE = re.compile(
 )
 NUMBER_RE = re.compile(r"(?<!\d)(\d{1,4})\s*(?:화|회)(?!\d)")
 MAX_EPISODES = 400
-MAX_SCANS = 110
+MAX_SCANS = 80  # keep each 30-minute update bounded and fair
 MIN_GAP_SECONDS = 0.65
 RECENT_CHECK_MINUTES = 30
 OLDER_CHECK_HOURS = 24
