@@ -433,7 +433,9 @@ function observePoster(item,art){
 }
 const video=$("video"),dlg=$("dlg");
 function validUrl(s){try{const u=new URL(s);return u.protocol==="https:"&&!u.username&&!u.password;}catch{return false;}}
-function validTvwikiPage(s){try{const u=new URL(s);return u.protocol==="https:"&&["tvwiki59.net","tvwiki60.net","tvwiki61.net"].includes(u.hostname)&&/^\/(?:drama|old_drama|movie|kor_movie|ent)\/\d+(?:\/\d+)?$/.test(u.pathname);}catch{return false;}}
+const TVWIKI_HOST_RE=/^tvwiki[1-9][0-9]{0,2}\.net$/;
+let tvwikiActiveHost="";
+function validTvwikiPage(s){try{const u=new URL(s);return u.protocol==="https:"&&TVWIKI_HOST_RE.test(u.hostname)&&/^\/(?:drama|old_drama|movie|kor_movie|ent)\/\d+(?:\/\d+)?$/.test(u.pathname)&&!u.username&&!u.password;}catch{return false;}}
 function isTvwikiListingOnly(item){return Boolean(item&&item.tvwikiPageStatus==="listing"&&validTvwikiPage(item.tvwikiPage))}
 function el(tag,cls,str){const x=document.createElement(tag);if(cls)x.className=cls;if(str!==undefined)x.textContent=str;return x;}
 
@@ -522,8 +524,8 @@ function canonicalTvwikiLink(link){
   if(typeof link!=="string")return link;
   try{
     const u=new URL(link);
-    if(u.protocol==="https:"&&["tvwiki59.net","tvwiki60.net"].includes(u.hostname)){
-      u.hostname="tvwiki61.net";
+    if(u.protocol==="https:"&&TVWIKI_HOST_RE.test(u.hostname)&&tvwikiActiveHost&&TVWIKI_HOST_RE.test(tvwikiActiveHost)){
+      u.hostname=tvwikiActiveHost;
       return u.href;
     }
   }catch{}
@@ -575,7 +577,10 @@ function render(){
     card.append(open,star);root.append(card);
   }
 }
-async function sync(){const button=$("reload");button.disabled=true;$("status").textContent="목록 확인 중…";try{const response=await fetch("./catalog.json?ts="+Date.now(),{cache:"no-store",credentials:"same-origin"});if(response.status===401){location.replace("/login");return}if(!response.ok)throw Error("HTTP "+response.status);const payload=await response.json();if(!Array.isArray(payload.items))throw Error("목록 형식 오류");seedItems=payload.items.map(normalize).filter(x=>x&&(validTvwikiPage(x.tvwikiPage)||x.episodes?.some(e=>validTvwikiPage(e.pageUrl))||Boolean(resolvedMedia(x))));items=seedItems;
+async function sync(){const button=$("reload");button.disabled=true;$("status").textContent="목록 확인 중…";try{const response=await fetch("./catalog.json?ts="+Date.now(),{cache:"no-store",credentials:"same-origin"});if(response.status===401){location.replace("/login");return}if(!response.ok)throw Error("HTTP "+response.status);const payload=await response.json();if(!Array.isArray(payload.items))throw Error("목록 형식 오류");
+const fromCatalog=payload.tvwikiSourceHost||payload.autoSync?.tvwikiHost||"";
+if(TVWIKI_HOST_RE.test(fromCatalog))tvwikiActiveHost=fromCatalog;
+seedItems=payload.items.map(normalize).filter(x=>x&&(validTvwikiPage(x.tvwikiPage)||x.episodes?.some(e=>validTvwikiPage(e.pageUrl))||Boolean(resolvedMedia(x))));items=seedItems;
 const korCount=items.filter(x=>x.category==="한국영화").length;
 const entCount=items.filter(x=>x.category==="예능").length;
 const korStatus=payload.tvwikiKorSync||{};
@@ -593,15 +598,17 @@ const fmtHistoryTime=value=>value&&!Number.isNaN(Date.parse(value))
   :"날짜 미확인";
 const checkedTime=fmtHistoryTime(checked);
 const updateStatus=latest.status||"unknown";
+const staleMinutes=checked&&!Number.isNaN(Date.parse(checked))?Math.max(0,Math.floor((Date.now()-Date.parse(checked))/60000)):Infinity;
 const sourceError=updateStatus!=="ok";
-const freshMark=sourceError?"원본 일부 점검 실패":"자동 갱신 정상";
+const sourceStale=staleMinutes>90;
+const freshMark=sourceError?"원본 점검 실패":sourceStale?"자동 갱신 지연 ("+staleMinutes+"분 전)":"자동 갱신 정상";
 const recentTitlesText=meaningfulTitles
   ?"최근 작품 추가 "+Object.values(meaningfulTitles.newTitles||{}).reduce((a,b)=>a+Number(b||0),0)+"편 ("+fmtHistoryTime(meaningfulTitles.checkedAt)+")"
   :"최근 작품 추가 이력 없음";
 const recentEpisodesText=meaningfulEpisodes
   ?"최근 회차 추가 "+Number(meaningfulEpisodes.newEpisodes)+"건 ("+fmtHistoryTime(meaningfulEpisodes.checkedAt)+")"
   :"최근 회차 추가 이력 없음";
-$("cinemaSyncInfo").textContent="TV위키61 "+freshMark+" · 마지막 점검 "+checkedTime
+$("cinemaSyncInfo").textContent="TV위키 ("+(tvwikiActiveHost||"주소 미확인")+") "+freshMark+" · 마지막 점검 "+checkedTime
   +" · 예능 "+entCount+"편"+(entStatus.totalPages?" (원본 "+entStatus.totalPages+"페이지)":"")
   +" · "+recentTitlesText+" · "+recentEpisodesText
   +" · 이번 회차 점검 "+(Number(epSync.detailPagesChecked||0)+Number(entEpisodeSync.detailPagesChecked||0))+"편"
@@ -949,7 +956,7 @@ document.addEventListener("visibilitychange",()=>{
     cinemaLastVisibilityCheck=Date.now();sync();
   }
 });
-setInterval(()=>{if(document.visibilityState==="visible"){cinemaLastVisibilityCheck=Date.now();sync()}},30*60*1000);
+setInterval(()=>{if(document.visibilityState==="visible"){cinemaLastVisibilityCheck=Date.now();sync()}},5*60*1000);
 </script>
 <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.6.15/dist/hls.min.js"></script>
 <script defer src="https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1"></script>
