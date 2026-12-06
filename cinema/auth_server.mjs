@@ -393,12 +393,19 @@ async function handler(req, res) {
       const data=await freshCatalog()||await readFile(path.join(directory,'catalog.json'));
       const catalog=JSON.parse(data.toString('utf8'));
       const allowedCategory=type==='drama'?'드라마':'예능';
-      const found=(catalog.items||[]).find(item=>{
+      const allowedWork=item=>{
         if(item.category!==allowedCategory)return false;
         const matches=/^https:\/\/tvwiki[1-9][0-9]{0,2}\.net\/(drama|ent)\/([0-9]+)(?:\/([0-9]+))?$/.exec(String(item.tvwikiPage||''));
         return matches&&matches[1]===type&&matches[2]===id;
-      });
-      if(!found){json(res,404,{ok:false,error:'등록된 작품을 찾을 수 없습니다.'});return;}
+      };
+      let found=(catalog.items||[]).find(allowedWork);
+      if(!found){
+        // Newly published titles may be visible from the live index before
+        // the scheduled repository sync has persisted them.
+        const index=await latestTitles(catalog.tvwikiSourceHost||process.env.TVWIKI_SOURCE_HOST||'');
+        found=index.items.find(allowedWork);
+      }
+      if(!found){json(res,404,{ok:false,error:'원본에 확인된 작품을 찾을 수 없습니다.'});return;}
       let details=String(found.tvwikiPage||'').match(/\/(?:drama|ent)\/\d+\/(\d+)$/)?.[1]||'';
       if(!details){
         const linked=(found.episodes||[]).filter(e=>Number.isInteger(e?.number)).sort((a,b)=>b.number-a.number)[0];
