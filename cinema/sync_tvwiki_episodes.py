@@ -16,9 +16,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+import tvwiki_source as source
+
 LOG = logging.getLogger("cinema.tvwiki.episodes")
-DOMAIN = "tvwiki61.net"
-URL_RE = re.compile(r"^https://tvwiki61\.net/(?P<route>drama|ent)/(?P<work_id>\d+)(?:/(?P<episode_id>\d+))?$")
+URL_RE = re.compile(r"^https://tvwiki[1-9][0-9]{0,2}\.net/(?P<route>drama|ent)/(?P<work_id>\d+)(?:/(?P<episode_id>\d+))?$")
 LIST_RE = re.compile(r'<div\s+id=["\']other_list["\'][^>]*>[\s\S]*?<ul[^>]*>([\s\S]*?)</ul>', re.I)
 ANCHOR_RE = re.compile(
     r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*class=["\'][^"\']*\btitle\b[^"\']*\bep-link\b[^"\']*["\'][^>]*>([\s\S]*?)</a>',
@@ -28,7 +29,7 @@ NUMBER_RE = re.compile(r"(?<!\d)(\d{1,4})\s*(?:화|회)(?!\d)")
 MAX_EPISODES = 400
 MAX_SCANS = 110
 MIN_GAP_SECONDS = 0.65
-RECENT_CHECK_HOURS = 3
+RECENT_CHECK_MINUTES = 30
 OLDER_CHECK_HOURS = 24
 
 
@@ -37,38 +38,24 @@ class SourceBlocked(Exception):
 
 
 def valid_work_url(url):
-    try:
-        parts = urllib.parse.urlsplit(str(url or ""))
-        if parts.scheme != "https" or parts.hostname not in (DOMAIN, "tvwiki60.net", "tvwiki59.net"):
-            return ""
-        clean = urllib.parse.urlunsplit(("https", DOMAIN, parts.path.rstrip("/"), "", ""))
-        return clean if URL_RE.fullmatch(clean) else ""
-    except ValueError:
+    parsed = source.parsed_tvwiki_link(url)
+    if not parsed or parsed[1].group("route") not in ("drama", "ent"):
         return ""
+    return source.canonical_link(url)
 
 
 def fetch_page(url):
-    url = valid_work_url(url)
-    if not url:
-        raise ValueError("Not a TVWiki drama or variety page URL")
-    request = urllib.request.Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (compatible; BRO-CINEMA-IndexSync/1.0)",
-        "Accept": "text/html,application/xhtml+xml",
-        "Accept-Language": "ko-KR,ko;q=0.9",
-    })
+    canonical = valid_work_url(url)
+    if not canonical:
+        raise ValueError("Not a verified TVWiki episode page")
+    route = URL_RE.fullmatch(canonical).group("route")
     try:
-        with urllib.request.urlopen(request, timeout=20) as res:
-            final = urllib.parse.urlsplit(res.geturl())
-            if final.scheme != "https" or final.hostname != DOMAIN:
-                raise ValueError("Unexpected off-host redirect")
-            buf = res.read(1_200_001)
-            if len(buf) > 1_200_000:
-                raise ValueError("Detail page exceeds HTML limit")
-            return buf.decode(res.headers.get_content_charset() or "utf-8", errors="replace")
+        return source.get_detail(canonical, route)
     except urllib.error.HTTPError as exc:
         if exc.code in (401, 403, 429):
-            raise SourceBlocked("Original website refused requests: " + str(exc.code)) from exc
+            raise SourceBlocked("Source declined metadata access: HTTP " + str(exc.code)) from exc
         raise
+
 
 
 def parse_episodes(source, work_id, route="drama"):
@@ -127,15 +114,23 @@ def sync_episodes_for_category(catalog, category, route, timestamp=None):
         last = _dt_iso(item.get("tvwikiEpisodeCheckedAt"))
         diff = (now - last).total_seconds() if last else float("inf")
         new_head = item.get("tvwikiEpisodeLastPage") != url
-        need = new_head or diff >= 3600 * (RECENT_CHECK_HOURS if is_recent else OLDER_CHECK_HOURS)
+        need = new_head or diff >= (60 * RECENT_CHECK_MINUTES if is_recent else 3600 * OLDER_CHECK_HOURS)
         if need:
             eligible.append((0 if is_recent and new_head else 1 if is_recent else 2,
                              last or dt.datetime(1970, 1, 1, tzinfo=dt.timezone.utc),
                              item, url, work_id))
     eligible.sort(key=lambda x: (x[0], x[1], x[4]))
+    # Preserve room for older programs; otherwise the 90 frequently updated
+    # recent shows can starve thousands of old titles forever.
+    recent_queue = [x for x in eligible if x[0] < 2]
+    older_queue = [x for x in eligible if x[0] >= 2]
+    scan_queue = recent_queue[:MAX_SCANS // 2] + older_queue[:MAX_SCANS // 2]
+    if len(scan_queue) < MAX_SCANS:
+        remaining = recent_queue[MAX_SCANS // 2:] + older_queue[MAX_SCANS // 2:]
+        scan_queue += remaining[:MAX_SCANS - len(scan_queue)]
     inspected = changed = new_count = errors = skipped_unstructured = 0
     refusal = ""
-    for _, _, item, url, work_id in eligible[:MAX_SCANS]:
+    for _, _, item, url, work_id in scan_queue:
         if inspected:
             time.sleep(MIN_GAP_SECONDS)
         try:
@@ -145,7 +140,7 @@ def sync_episodes_for_category(catalog, category, route, timestamp=None):
             refusal = str(exc)
             LOG.warning("Stopping TVWiki episode sync after source refusal: %s", refusal)
             break
-        except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
+        except (urllib.error.URLError, TimeoutError, OSError, ValueError, RuntimeError) as exc:
             errors += 1
             LOG.warning("TVWiki episode index unavailable for %s: %s", item.get("title"), exc)
             continue
