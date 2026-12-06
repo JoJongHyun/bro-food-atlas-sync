@@ -20,7 +20,7 @@ import tvwiki_source as source
 
 LOG = logging.getLogger("cinema.tvwiki.ent")
 LAST_RE = re.compile(r'<a\s+href="([^"]+)"\s+class="pg_page pg_end"', re.I)
-MAX_PAGES_PER_RUN = 90
+MAX_PAGES_PER_RUN = 31  # bounded historical scan, resumed next run
 MIN_CARD_COUNT = 8
 SCAN_PAUSE = 0.7
 SCHEMA_VERSION = 3  # Verified live-domain index
