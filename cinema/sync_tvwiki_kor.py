@@ -27,7 +27,7 @@ LAST_RE = re.compile(r'<a\s+href="([^"]+)"\s+class="pg_page pg_end"', re.I)
 MAX_PAGES = 250
 MINIMUM_CARDS = 10
 REQUEST_DELAY = 0.7
-MAX_PER_RUN = 160  # page 1 + up to 159 other pages, enough for current 151-page index
+MAX_PER_RUN = 41  # newest page plus forty historical pages per run
 SOURCE_SCHEMA_VERSION = 5  # Dynamic verified host + ongoing full-list sync
 
 def now_iso():
