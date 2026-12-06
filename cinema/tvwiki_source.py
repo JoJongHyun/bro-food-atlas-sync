@@ -140,30 +140,54 @@ def current_host():
     return _ACTIVE_HOST or discover_host()
 
 
+def probe_host_candidates(previous=None):
+    """First inspect previously confirmed domains, then nearby successor domains.
+
+    Domain numbering is a discovery *candidate* only, never proof or a
+    generated media link. A candidate becomes active only after its own public
+    movie index verifies consistent real title links.
+    """
+    seeds = [previous, os.getenv("TVWIKI_SOURCE_HOST"), "tvwiki61.net", "tvwiki60.net"]
+    ordered = []
+    seen = set()
+
+    def add(name):
+        if trusted_host(name) and name not in seen:
+            ordered.append(name)
+            seen.add(name)
+
+    for seed in seeds:
+        add(seed)
+    suffixes = [int(re.fullmatch(r"tvwiki(\d+)\.net", name).group(1))
+                for name in ordered]
+    if suffixes:
+        latest = max(suffixes)
+        # This bounded successor search handles site moves even when previous
+        # domains stop serving or redirecting. Never bypass source refusal.
+        for suffix in range(latest + 1, min(999, latest + 24) + 1):
+            add("tvwiki" + str(suffix) + ".net")
+    return ordered
+
+
 def discover_host(previous=None):
-    """Use existing index hosts only as probes; source title URLs select host."""
+    """Detect actual TVWiki domain, including when historical host is offline."""
     global _ACTIVE_HOST
     if _ACTIVE_HOST:
         return _ACTIVE_HOST
-    candidates = (
-        previous,
-        os.getenv("TVWIKI_SOURCE_HOST"),
-        "tvwiki61.net",
-        "tvwiki60.net",
-    )
-    checked = set()
+    candidates = probe_host_candidates(previous)
     failures = []
     for candidate in candidates:
-        if not trusted_host(candidate) or candidate in checked:
-            continue
-        checked.add(candidate)
         try:
-            source_html, _ = _download("https://" + candidate + "/movie?sst=subidx&page=1", "movie")
+            source_html, _ = _download(
+                "https://" + candidate + "/movie?sst=subidx&page=1", "movie",
+                timeout=5,
+            )
             discovered = index_host_from_markup(source_html)
             if not discovered:
                 raise ValueError("No consistent host in movie-list links")
             verification, final_host = _download(
-                "https://" + discovered + "/movie?sst=subidx&page=1", "movie"
+                "https://" + discovered + "/movie?sst=subidx&page=1", "movie",
+                timeout=9,
             )
             if final_host != discovered or index_host_from_markup(verification) != discovered:
                 raise ValueError("New hostname could not be independently verified")
@@ -173,10 +197,11 @@ def discover_host(previous=None):
         except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
             failures.append(candidate + ": " + str(exc)[:100])
             if isinstance(exc, urllib.error.HTTPError) and exc.code in (401, 403, 429):
-                # The source refused requests: avoid repeated probes.
+                # Respect source refusal; never scan for alternatives to
+                # circumvent an access restriction.
                 break
     raise RuntimeError("TVWiki hostname discovery failed; prior catalog must be retained. " +
-                       " | ".join(failures[:3]))
+                       " | ".join(failures[:4]))
 
 
 def get_index(route, page=1, max_pages=250):
