@@ -187,10 +187,21 @@ def get_index(route, page=1, max_pages=250):
         {"sst": "subidx", "page": page}
     )
     body, final_host = _download(url, route)
-    if final_host != host or index_host_from_markup(body, route) != host:
-        # Some pages use listing-only URLs; the dominant title host must
-        # still match the independently verified current source domain.
+    if final_host != host:
         raise ValueError("TVWiki hostname changed during sync: recheck on next run")
+    if page == 1:
+        if index_host_from_markup(body, route) != host:
+            raise ValueError("TVWiki metadata listing changed its hostname")
+    else:
+        # Last page may contain fewer than ten items; still validate its
+        # trusted route/host and never accept a different domain's links.
+        section = LIST_SECTION.search(body)
+        urls = TITLE_LINK.findall(section.group(1)) if section else []
+        if not urls or any(
+            not parsed_tvwiki_link(u, route) or
+            parsed_tvwiki_link(u, route)[0].hostname != host for u in urls
+        ):
+            raise ValueError("TVWiki metadata listing has invalid source links")
     return body
 
 
