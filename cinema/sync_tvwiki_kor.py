@@ -16,10 +16,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+import tvwiki_source as source
+
 LOG = logging.getLogger("cinema.tvwiki.kr")
-SOURCE = "https://tvwiki61.net/kor_movie"
-HOST = "tvwiki61.net"
-WORK_RE = re.compile(r"^https://tvwiki61\.net/kor_movie/(\d+)(?:/(\d+))?$")
+WORK_RE = re.compile(r"^https://tvwiki[1-9][0-9]{0,2}\.net/kor_movie/(\d+)(?:/(\d+))?$")
 CARD_RE = re.compile(r'<div\s+class="box"\s*>(.*?)</div>', re.S | re.I)
 TITLE_RE = re.compile(r'<a\s+href="([^"]+)"\s+class="title2"[^>]*>(.*?)</a>', re.S | re.I)
 POSTER_RE = re.compile(r'<img\s+src="([^"]+)"', re.I)
@@ -28,54 +28,29 @@ MAX_PAGES = 250
 MINIMUM_CARDS = 10
 REQUEST_DELAY = 0.7
 MAX_PER_RUN = 160  # page 1 + up to 159 other pages, enough for current 151-page index
-SOURCE_SCHEMA_VERSION = 4  # New tvwiki61 domain and full source-link revalidation
+SOURCE_SCHEMA_VERSION = 5  # Dynamic verified host + ongoing full-list sync
 
 def now_iso():
     return dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 
 def valid_movie_url(url):
-    try:
-        parsed = urllib.parse.urlsplit(html.unescape(str(url)))
-        if parsed.scheme != "https" or parsed.hostname not in (HOST, "tvwiki60.net", "tvwiki59.net"):
-            return ""
-        value = urllib.parse.urlunsplit((parsed.scheme, HOST, parsed.path, "", ""))
-        return value if WORK_RE.fullmatch(value) else ""
-    except (TypeError, ValueError):
-        return ""
+    return source.canonical_link(url, route="kor_movie")
+
 
 def work_id(url):
-    found = WORK_RE.fullmatch(valid_movie_url(url))
-    return found.group(1) if found else None
+    parsed = source.parsed_tvwiki_link(url, "kor_movie")
+    return parsed[1].group("work") if parsed else None
+
 
 def fetch_index(page):
     if not 1 <= page <= MAX_PAGES:
         raise ValueError("Page index exceeds crawler bounds")
-    qs = urllib.parse.urlencode({"sst": "subidx", "page": page})
-    url = SOURCE + "?" + qs
-    req = urllib.request.Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (compatible; BRO-CINEMA-IndexSync/1.0)",
-        "Accept": "text/html,application/xhtml+xml",
-        "Accept-Language": "ko-KR,ko;q=0.9",
-    })
-    last = None
-    for attempt in range(2):
-        try:
-            with urllib.request.urlopen(req, timeout=17) as res:
-                final = urllib.parse.urlsplit(res.geturl())
-                if final.hostname != HOST or final.path != "/kor_movie":
-                    raise RuntimeError("Unexpected redirect away from source category")
-                body = res.read(1_200_001)
-                if len(body) > 1_200_000:
-                    raise RuntimeError("Index response exceeded safety limit")
-                charset = res.headers.get_content_charset() or "utf-8"
-                return body.decode(charset, errors="replace")
-        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
-            last = exc
-            if isinstance(exc, urllib.error.HTTPError) and exc.code in (401, 403, 429):
-                break  # Respect refusal and rate-limit responses.
-            if attempt == 0:
-                time.sleep(2)
-    raise RuntimeError("Source page unavailable: " + str(last))
+    try:
+        return source.get_index("kor_movie", page, MAX_PAGES)
+    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError,
+            OSError, ValueError, RuntimeError) as exc:
+        raise RuntimeError("Public Korean movie category temporarily unavailable: " + str(exc)) from exc
+
 
 def parse_index(text):
     main = re.search(r'<div\s+id="list_type"[^>]*>(.*?)</ul>', text, re.S | re.I)
@@ -99,10 +74,12 @@ def parse_index(text):
         poster = html.unescape(poster_match.group(1)) if poster_match else ""
         try:
             pu = urllib.parse.urlsplit(poster)
-            if pu.scheme != "https" or pu.hostname not in ("tvwiki61.net", "image.tmdb.org") or pu.path.endswith("/no3.png"):
+            if pu.scheme != "https" or not (source.trusted_host(pu.hostname) or pu.hostname == "image.tmdb.org") or pu.path.endswith("/no3.png"):
                 poster = ""
         except ValueError:
             poster = ""
+        if poster:
+            poster = source.canonical_asset(poster)
         entries.append({"id": "tvwiki-kr-" + movie_id,
                         "category": "한국영화",
                         "title": name,
@@ -137,7 +114,7 @@ def sync_kr_movies(catalog, timestamp=None):
     except (RuntimeError, ValueError) as exc:
         LOG.warning("TVWiki source unavailable: %s", exc)
         state.update({"status": "source_unavailable", "checkedAt": stamp,
-                      "source": SOURCE, "tvwikiLinked": old_linked,
+                      "source": "TVWiki public Korean-film list", "tvwikiLinked": old_linked,
                       "note": str(exc)[:180]})
         catalog["tvwikiKorSync"] = state
         return state
@@ -217,7 +194,7 @@ def sync_kr_movies(catalog, timestamp=None):
         "sort": "recent_broadcast",
         "status": "ok" if not failed_at else "partial",
         "schemaVersion": SOURCE_SCHEMA_VERSION,
-        "source": SOURCE, "checkedAt": stamp, "totalPages": total,
+        "source": "https://" + source.current_host() + "/kor_movie", "checkedAt": stamp, "totalPages": total,
         "pagesFetched": 1 + (failed_at - cursor if failed_at else len(pages)),
         "scanNextPage": state.get("nextPage", 2), "fullScanComplete": state.get("completedSchemaVersion") == SOURCE_SCHEMA_VERSION,
         "newTitles": added, "updatedLinks": updated,
