@@ -11,6 +11,9 @@ function listing(host,route='movie'){
 }
 test('live index uses only validated current TVWiki hostname',()=>{
   assert.equal(s.dominantHost(listing('tvwiki70.net'),'movie'),'tvwiki70.net');
+  assert.ok(s.hostProbeCandidates('tvwiki61.net').includes('tvwiki70.net'));
+  assert.ok(s.hostProbeCandidates('tvwiki70.net').includes('tvwiki71.net'));
+  assert.ok(!s.hostProbeCandidates('untrusted.example').includes('untrusted.example'));
   assert.equal(s.dominantHost(listing('untrusted.example'),'movie'),'');
   assert.equal(s.pathParts('https://tvwiki70.net/movie/123/456','movie').work,'123');
   assert.equal(s.pathParts('http://tvwiki70.net/movie/123/456','movie'),null);
