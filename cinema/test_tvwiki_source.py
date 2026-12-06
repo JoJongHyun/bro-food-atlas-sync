@@ -41,6 +41,22 @@ try:
     assert len(calls) == 2, calls
 finally:
     source._download = was
+# When the previous domains are dead rather than redirected, successor
+# discovery must still find a verified current public metadata list.
+source._ACTIVE_HOST = None
+assert "tvwiki70.net" in source.probe_host_candidates("tvwiki61.net")
+try:
+    calls = []
+    def simulated_offline(url, route=None, timeout=20):
+        calls.append(url)
+        if "tvwiki70.net" in url:
+            return listing("tvwiki70.net"), "tvwiki70.net"
+        raise source.urllib.error.URLError("Old hostname is offline")
+    source._download = simulated_offline
+    assert source.discover_host("tvwiki61.net") == "tvwiki70.net"
+    assert len(calls) >= 2
+finally:
+    source._download = was
 source.activate_host("tvwiki70.net")
 
 assert valid_work_url("https://tvwiki61.net/drama/7/9") == "https://tvwiki70.net/drama/7/9"
