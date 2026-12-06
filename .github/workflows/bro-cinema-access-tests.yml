@@ -8,6 +8,9 @@ on:
       - 'cinema/admin.html'
       - 'cinema/sw-secure.js'
       - 'cinema/test_auth_server.mjs'
+      - 'cinema/tvwiki_live.mjs'
+      - 'cinema/test_tvwiki_live.mjs'
+      - 'cinema/app.html'
       - 'cinema/index.html'
       - '.github/workflows/bro-cinema-access-tests.yml'
   workflow_dispatch:
@@ -27,4 +30,6 @@ jobs:
       - name: Check server syntax
         run: node --check cinema/auth_server.mjs
       - name: Test authentication and access isolation
-        run: node --test cinema/test_auth_server.mjs
+        run: |
+          node --test cinema/test_tvwiki_live.mjs
+          node --test cinema/test_auth_server.mjs
