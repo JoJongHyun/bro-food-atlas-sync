@@ -1,7 +1,7 @@
 // BRO CINEMA: public index/episode metadata only, never streaming media.
 // Browser users cannot supply an upstream URL, host or arbitrary path.
 // All outbound connections must match a trusted TVWiki numbered hostname.
-const HOST_RE = /^tvwiki[1-9][0-9]{0,2}\.net$/;
+const HOST_RE = /^tvwiki[1-9][0-9]{0,2}\.(?:net|site)$/;
 const ROUTES = new Set(["movie","kor_movie","drama","ent"]);
 const TLT_MS = 15 * 60 * 1000;
 const EP_TTL_MS = 10 * 60 * 1000;
@@ -83,15 +83,20 @@ async function boundedFetch(url,timeoutMs=15000){
   throw Error("Too many metadata redirects");
 }
 function hostProbeCandidates(preferred){
-  // A hostname is a discovery candidate, not a trusted video address.
-  // Actual adoption requires a matching live public title index.
   const seen=new Set(),ordered=[];
   function add(host){
     if(HOST_RE.test(host||"")&&!seen.has(host)){seen.add(host);ordered.push(host)}
   }
-  for(const host of [preferred,hostCache.value,"tvwiki61.net","tvwiki60.net"])add(host);
-  const latest=Math.max(...ordered.map(host=>Number(/tvwiki(\d+)\.net/.exec(host)?.[1]||0)));
-  for(let n=latest+1;n<=Math.min(999,latest+24);n++)add("tvwiki"+n+".net");
+  // Keep a known live .site index as a safe discovery starting point, but
+  // independently verify it and reject it if the source has moved again.
+  for(const host of [preferred,hostCache.value,"tvwiki27.site","tvwiki61.net","tvwiki60.net"])add(host);
+  for(const suffix of ["site","net"]){
+    const numbers=ordered.map(host=>new RegExp("^tvwiki(\\d+)\\."+suffix+"$").exec(host))
+      .filter(Boolean).map(match=>Number(match[1]));
+    if(!numbers.length)continue;
+    const latest=Math.max(...numbers);
+    for(let n=latest+1;n<=Math.min(999,latest+24);n++)add("tvwiki"+n+"."+suffix);
+  }
   return ordered;
 }
 async function verifyHost(probeHost){
@@ -106,7 +111,7 @@ async function verifyHost(probeHost){
 async function currentHost(preferred){
   if(hostCache.value&&Date.now()<hostCache.until)return hostCache.value;
   const candidates=hostProbeCandidates(preferred);
-  const seedCount=Math.min(candidates.length,new Set([preferred,hostCache.value,"tvwiki61.net","tvwiki60.net"].filter(x=>HOST_RE.test(x||""))).size);
+  const seedCount=Math.min(candidates.length,new Set([preferred,hostCache.value,"tvwiki27.site","tvwiki61.net","tvwiki60.net"].filter(x=>HOST_RE.test(x||""))).size);
   // Previously confirmed sources are checked first, before any look-ahead.
   for(const candidate of candidates.slice(0,seedCount)){
     try{

@@ -14,6 +14,11 @@ def listing(host, route="movie", count=20):
     ) + '</ul></div>'
 
 assert source.index_host_from_markup(listing("tvwiki70.net")) == "tvwiki70.net"
+assert source.trusted_host("tvwiki27.site")
+assert source.parsed_tvwiki_link("https://tvwiki27.site/drama/124/555", "drama")
+assert not source.trusted_host("tvwiki27.site.evil.test")
+assert source.index_host_from_markup(listing("tvwiki27.site")) == "tvwiki27.site"
+assert "tvwiki28.site" in source.probe_host_candidates("tvwiki27.site")
 assert source.index_host_from_markup(listing("tvwiki70.net", count=4)) == ""
 assert source.index_host_from_markup(listing("untrusted.example")) == ""
 assert not source.trusted_host("tvwiki70.net.evil.example")

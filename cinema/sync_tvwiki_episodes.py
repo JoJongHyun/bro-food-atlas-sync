@@ -19,7 +19,7 @@ import urllib.request
 import tvwiki_source as source
 
 LOG = logging.getLogger("cinema.tvwiki.episodes")
-URL_RE = re.compile(r"^https://tvwiki[1-9][0-9]{0,2}\.net/(?P<route>drama|ent)/(?P<work_id>\d+)(?:/(?P<episode_id>\d+))?$")
+URL_RE = re.compile(r"^https://tvwiki[1-9][0-9]{0,2}\.(?:net|site)/(?P<route>drama|ent)/(?P<work_id>\d+)(?:/(?P<episode_id>\d+))?$")
 LIST_RE = re.compile(r'<div\s+id=["\']other_list["\'][^>]*>[\s\S]*?<ul[^>]*>([\s\S]*?)</ul>', re.I)
 ANCHOR_RE = re.compile(
     r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*class=["\'][^"\']*\btitle\b[^"\']*\bep-link\b[^"\']*["\'][^>]*>([\s\S]*?)</a>',

@@ -19,7 +19,7 @@ import urllib.parse
 import urllib.request
 
 LOG = logging.getLogger("cinema.tvwiki.source")
-HOST_RE = re.compile(r"^tvwiki(?:[1-9][0-9]{0,2})\.net$", re.I)
+HOST_RE = re.compile(r"^tvwiki(?:[1-9][0-9]{0,2})\.(?:net|site)$", re.I)
 ROUTES = frozenset(("movie", "kor_movie", "drama", "old_drama", "ent"))
 TITLE_LINK = re.compile(
     r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*class=["\'][^"\']*\btitle2\b[^"\']*["\']',
@@ -147,7 +147,7 @@ def probe_host_candidates(previous=None):
     generated media link. A candidate becomes active only after its own public
     movie index verifies consistent real title links.
     """
-    seeds = [previous, os.getenv("TVWIKI_SOURCE_HOST"), "tvwiki61.net", "tvwiki60.net"]
+    seeds = [previous, os.getenv("TVWIKI_SOURCE_HOST"), "tvwiki27.site", "tvwiki61.net", "tvwiki60.net"]
     ordered = []
     seen = set()
 
@@ -158,14 +158,18 @@ def probe_host_candidates(previous=None):
 
     for seed in seeds:
         add(seed)
-    suffixes = [int(re.fullmatch(r"tvwiki(\d+)\.net", name).group(1))
-                for name in ordered]
-    if suffixes:
-        latest = max(suffixes)
-        # This bounded successor search handles site moves even when previous
-        # domains stop serving or redirecting. Never bypass source refusal.
+    # Each suffix uses a separate numeric progression. A move from .net
+    # to .site may restart numbering (e.g. tvwiki80.net -> tvwiki27.site).
+    # A candidate is never accepted without live public index validation.
+    for suffix_type in ("site", "net"):
+        numbers = [int(m.group(1)) for name in ordered
+                   if (m := re.fullmatch(
+                       r"tvwiki(\d+)\." + suffix_type, name))]
+        if not numbers:
+            continue
+        latest = max(numbers)
         for suffix in range(latest + 1, min(999, latest + 24) + 1):
-            add("tvwiki" + str(suffix) + ".net")
+            add("tvwiki" + str(suffix) + "." + suffix_type)
     return ordered
 
 

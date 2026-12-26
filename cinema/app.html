@@ -433,7 +433,7 @@ function observePoster(item,art){
 }
 const video=$("video"),dlg=$("dlg");
 function validUrl(s){try{const u=new URL(s);return u.protocol==="https:"&&!u.username&&!u.password;}catch{return false;}}
-const TVWIKI_HOST_RE=/^tvwiki[1-9][0-9]{0,2}\.net$/;
+const TVWIKI_HOST_RE=/^tvwiki[1-9][0-9]{0,2}\.(?:net|site)$/;
 let tvwikiActiveHost="";
 function validTvwikiPage(s){try{const u=new URL(s);return u.protocol==="https:"&&TVWIKI_HOST_RE.test(u.hostname)&&/^\/(?:drama|old_drama|movie|kor_movie|ent)\/\d+(?:\/\d+)?$/.test(u.pathname)&&!u.username&&!u.password;}catch{return false;}}
 function isTvwikiListingOnly(item){return Boolean(item&&item.tvwikiPageStatus==="listing"&&validTvwikiPage(item.tvwikiPage))}

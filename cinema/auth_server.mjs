@@ -265,9 +265,9 @@ async function handler(req, res) {
   const route = url.pathname;
   const method = req.method || 'GET';
   if (route === '/healthz' && method === 'GET') {
-    const sourceHost = process.env.TVWIKI_SOURCE_HOST || 'tvwiki61.net';
+    const sourceHost = process.env.TVWIKI_SOURCE_HOST || 'tvwiki27.site';
     json(res, 200, {
-      ok:true,metadataSourceHost:/^tvwiki[0-9]+\.net$/.test(sourceHost)?sourceHost:'unknown',
+      ok:true,metadataSourceHost:/^tvwiki[1-9][0-9]{0,2}\.(?:net|site)$/.test(sourceHost)?sourceHost:'unknown',
       catalogProxyEnabled:remoteCatalogEnabled,
       catalogSource:remoteCatalog.error?'cached-or-bundled':remoteCatalog.checkedAt?'github-latest':'not-yet-fetched',
       catalogRemoteCheckedAt:remoteCatalog.checkedAt?new Date(remoteCatalog.checkedAt).toISOString():null
@@ -395,7 +395,7 @@ async function handler(req, res) {
       const allowedCategory=type==='drama'?'드라마':'예능';
       const allowedWork=item=>{
         if(item.category!==allowedCategory)return false;
-        const matches=/^https:\/\/tvwiki[1-9][0-9]{0,2}\.net\/(drama|ent)\/([0-9]+)(?:\/([0-9]+))?$/.exec(String(item.tvwikiPage||''));
+        const matches=/^https:\/\/tvwiki[1-9][0-9]{0,2}\.(?:net|site)\/(drama|ent)\/([0-9]+)(?:\/([0-9]+))?$/.exec(String(item.tvwikiPage||''));
         return matches&&matches[1]===type&&matches[2]===id;
       };
       let found=(catalog.items||[]).find(allowedWork);

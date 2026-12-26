@@ -19,7 +19,7 @@ import urllib.request
 import tvwiki_source as source
 
 LOG = logging.getLogger("cinema.tvwiki.kr")
-WORK_RE = re.compile(r"^https://tvwiki[1-9][0-9]{0,2}\.net/kor_movie/(\d+)(?:/(\d+))?$")
+WORK_RE = re.compile(r"^https://tvwiki[1-9][0-9]{0,2}\.(?:net|site)/kor_movie/(\d+)(?:/(\d+))?$")
 CARD_RE = re.compile(r'<div\s+class="box"\s*>(.*?)</div>', re.S | re.I)
 TITLE_RE = re.compile(r'<a\s+href="([^"]+)"\s+class="title2"[^>]*>(.*?)</a>', re.S | re.I)
 POSTER_RE = re.compile(r'<img\s+src="([^"]+)"', re.I)
