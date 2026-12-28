@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:17:44+00:00",
+  "updatedAt": "2026-12-28T08:53:07+00:00",
   "description": "검증한 첫 방송/공개일을 기준으로 정렬하는 작품 목록. 합법적 영상 소스 미연결 작품은 정보만 표시.",
   "items": [
     {
@@ -1786,9 +1786,9 @@
       "tvmazeId": 89763,
       "sourceProvider": "TVWiki recent broadcast listing",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12640/406799975",
-      "tvwikiRank": 15
+      "tvwikiRank": 16
     },
     {
       "id": "new-2026-drama-2",
@@ -1865,9 +1865,9 @@
       ],
       "sourceProvider": "TVWiki recent broadcast listing",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12669/406799536",
-      "tvwikiRank": 16
+      "tvwikiRank": 17
     },
     {
       "id": "new-2026-drama-3",
@@ -1944,9 +1944,9 @@
       ],
       "sourceProvider": "TVWiki recent broadcast listing",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12667/406799487",
-      "tvwikiRank": 17
+      "tvwikiRank": 18
     },
     {
       "id": "new-2026-drama-4",
@@ -2042,9 +2042,9 @@
       "tvmazeId": 95084,
       "sourceProvider": "TVWiki recent broadcast listing",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12660/406798769",
-      "tvwikiRank": 20
+      "tvwikiRank": 21
     },
     {
       "id": "new-2026-drama-5",
@@ -2100,9 +2100,9 @@
       ],
       "sourceProvider": "TVWiki recent broadcast listing",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12628/406791825",
-      "tvwikiRank": 32
+      "tvwikiRank": 33
     },
     {
       "id": "new-2026-drama-6",
@@ -2169,9 +2169,9 @@
       ],
       "sourceProvider": "TVWiki recent broadcast listing",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12612/406793650",
-      "tvwikiRank": 26
+      "tvwikiRank": 27
     },
     {
       "id": "new-2026-drama-7",
@@ -2299,9 +2299,9 @@
       "tvmazeId": 94682,
       "sourceProvider": "TVWiki recent broadcast listing",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12555/406796269",
-      "tvwikiRank": 23
+      "tvwikiRank": 24
     },
     {
       "id": "new-2026-drama-8",
@@ -2445,9 +2445,9 @@
       "tvmazeId": 91448,
       "sourceProvider": "TVWiki recent broadcast listing",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12480/406794566",
-      "tvwikiRank": 24
+      "tvwikiRank": 25
     },
     {
       "id": "new-2026-drama-9",
@@ -2591,9 +2591,9 @@
       "tvmazeId": 94124,
       "sourceProvider": "TVWiki recent broadcast listing",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12467/406793584",
-      "tvwikiRank": 28
+      "tvwikiRank": 29
     },
     {
       "id": "new-2026-drama-10",
@@ -2789,9 +2789,9 @@
       "tvmazeId": 90249,
       "sourceProvider": "TVWiki recent broadcast listing",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12417/406794555",
-      "tvwikiRank": 25
+      "tvwikiRank": 26
     },
     {
       "id": "new-2026-drama-11",
@@ -2967,9 +2967,9 @@
       "tvmazeId": 91309,
       "sourceProvider": "TVWiki recent broadcast listing",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12394/406792033",
-      "tvwikiRank": 31
+      "tvwikiRank": 32
     },
     {
       "id": "new-2026-drama-12",
@@ -3036,9 +3036,9 @@
       ],
       "sourceProvider": "TVWiki recent broadcast listing",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12379/406784929",
-      "tvwikiRank": 41
+      "tvwikiRank": 42
     },
     {
       "id": "new-2026-drama-13",
@@ -3110,9 +3110,9 @@
       ],
       "sourceProvider": "TVWiki recent broadcast listing",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12387/406799060",
-      "tvwikiRank": 19
+      "tvwikiRank": 20
     },
     {
       "id": "new-2026-drama-14",
@@ -3189,9 +3189,9 @@
       ],
       "sourceProvider": "TVWiki recent broadcast listing",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12384/406791186",
-      "tvwikiRank": 33
+      "tvwikiRank": 34
     },
     {
       "id": "new-2026-drama-15",
@@ -55251,7 +55251,7 @@
         }
       ],
       "tvmazeId": 94429,
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12484/406798579",
       "episodes": [
         {
@@ -55335,7 +55335,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12484/406798579"
         }
       ],
-      "tvwikiRank": 21
+      "tvwikiRank": 22
     },
     {
       "id": "tvwiki-drama-4124",
@@ -55597,7 +55597,7 @@
         }
       ],
       "tvmazeId": 93245,
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4124/406801709",
       "episodes": [
         {
@@ -55816,7 +55816,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4124/406801709"
         }
       ],
-      "tvwikiRank": 2
+      "tvwikiRank": 4
     },
     {
       "id": "tvwiki-drama-12360",
@@ -55827,7 +55827,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/7e981ba6c56a28b3f593043801b41db8e6c0b5ee.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12360/406801299",
       "episodes": [
         {
@@ -56156,7 +56156,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12360/406801299"
         }
       ],
-      "tvwikiRank": 5
+      "tvwikiRank": 7
     },
     {
       "id": "tvwiki-drama-4132",
@@ -56730,7 +56730,7 @@
         }
       ],
       "tvmazeId": 94372,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4132/406801296",
       "episodes": [
         {
@@ -57164,7 +57164,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4132/406801296"
         }
       ],
-      "tvwikiRank": 6
+      "tvwikiRank": 8
     },
     {
       "id": "tvwiki-drama-4103",
@@ -57175,7 +57175,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/ff1f212b78f87fe3ffbea2738e6740b7c78f3772.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4103/406801288",
       "episodes": [
         {
@@ -57724,7 +57724,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4103/406801288"
         }
       ],
-      "tvwikiRank": 7
+      "tvwikiRank": 9
     },
     {
       "id": "tvwiki-drama-12482",
@@ -57802,7 +57802,7 @@
         }
       ],
       "tvmazeId": 94793,
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12482/406792933",
       "episodes": [
         {
@@ -57856,7 +57856,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12482/406792933"
         }
       ],
-      "tvwikiRank": 30
+      "tvwikiRank": 31
     },
     {
       "id": "tvwiki-drama-12535",
@@ -57918,7 +57918,7 @@
         }
       ],
       "tvmazeId": 94650,
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12535/406793606",
       "episodes": [
         {
@@ -57972,7 +57972,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12535/406793606"
         }
       ],
-      "tvwikiRank": 27
+      "tvwikiRank": 28
     },
     {
       "id": "tvwiki-drama-12639",
@@ -57983,9 +57983,9 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/267d7d30f4f838ff1405b5d9382e717a81a27c4d.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12639/406790475",
-      "tvwikiRank": 34
+      "tvwikiRank": 35
     },
     {
       "id": "tvwiki-drama-12442",
@@ -57996,7 +57996,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/aGX71DFozG55achSbKd225LHGMj.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12442/406789819",
       "episodes": [
         {
@@ -58050,7 +58050,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12442/406789819"
         }
       ],
-      "tvwikiRank": 35
+      "tvwikiRank": 36
     },
     {
       "id": "tvwiki-drama-12391",
@@ -58061,7 +58061,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/etZ2mRnlt4Rip1011nlb6zm3HoS.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12391/406789621",
       "episodes": [
         {
@@ -58090,7 +58090,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12391/406789621"
         }
       ],
-      "tvwikiRank": 36
+      "tvwikiRank": 37
     },
     {
       "id": "tvwiki-drama-12351",
@@ -58101,7 +58101,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/hLBNb9tUcYnJ879XKxJD68Ort2y.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12351/406788717",
       "episodes": [
         {
@@ -58165,7 +58165,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12351/406788717"
         }
       ],
-      "tvwikiRank": 37
+      "tvwikiRank": 38
     },
     {
       "id": "tvwiki-drama-4144",
@@ -58250,7 +58250,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4144/406788710"
         }
       ],
-      "tvwikiRank": 38
+      "tvwikiRank": 39
     },
     {
       "id": "tvwiki-drama-12556",
@@ -58261,7 +58261,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/yyA9CI8BLNg6LtVRvmVxki4xiGb.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12556/406788432",
       "episodes": [
         {
@@ -58305,7 +58305,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12556/406788432"
         }
       ],
-      "tvwikiRank": 39
+      "tvwikiRank": 40
     },
     {
       "id": "tvwiki-drama-4148",
@@ -58370,7 +58370,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4148/406786530"
         }
       ],
-      "tvwikiRank": 40
+      "tvwikiRank": 41
     },
     {
       "id": "tvwiki-drama-4146",
@@ -58435,7 +58435,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4146/406784730"
         }
       ],
-      "tvwikiRank": 42
+      "tvwikiRank": 43
     },
     {
       "id": "tvwiki-drama-4139",
@@ -58510,7 +58510,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4139/406784154"
         }
       ],
-      "tvwikiRank": 43
+      "tvwikiRank": 44
     },
     {
       "id": "tvwiki-drama-12371",
@@ -58521,7 +58521,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/34159e553800062bb9cea7ec9d394f5569621ff2.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12371/406783797",
       "episodes": [
         {
@@ -58565,7 +58565,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12371/406783797"
         }
       ],
-      "tvwikiRank": 44
+      "tvwikiRank": 45
     },
     {
       "id": "tvwiki-drama-4136",
@@ -58576,7 +58576,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/29eba3abb73582b4b343bb04c8709ed0e75a5566.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4136/406783509",
       "episodes": [
         {
@@ -58700,7 +58700,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4136/406783509"
         }
       ],
-      "tvwikiRank": 45
+      "tvwikiRank": 46
     },
     {
       "id": "tvwiki-drama-1303",
@@ -58711,7 +58711,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/file/drama/7c18d03b2c7246d3f5308cd1a116f0ec30047fd8.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/1303/406782995",
       "episodes": [
         {
@@ -58775,7 +58775,7 @@
           "pageUrl": "https://tvwiki28.site/drama/1303/405567974"
         }
       ],
-      "tvwikiRank": 46
+      "tvwikiRank": 47
     },
     {
       "id": "tvwiki-drama-4137",
@@ -58840,7 +58840,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4137/406782815"
         }
       ],
-      "tvwikiRank": 47
+      "tvwikiRank": 48
     },
     {
       "id": "tvwiki-drama-4135",
@@ -58851,7 +58851,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/21658cf865a1dd3eb49d8d2dcbaf086c1ba28ed0.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4135/406782808",
       "episodes": [
         {
@@ -58915,7 +58915,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4135/406782808"
         }
       ],
-      "tvwikiRank": 48
+      "tvwikiRank": 49
     },
     {
       "id": "tvwiki-drama-4145",
@@ -58960,7 +58960,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4145/406782726"
         }
       ],
-      "tvwikiRank": 49
+      "tvwikiRank": 50
     },
     {
       "id": "tvwiki-drama-3969",
@@ -58971,7 +58971,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/5f673d793dac553e2df954d7e80d01235edac9c6.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/3969/406782411",
       "episodes": [
         {
@@ -59005,7 +59005,7 @@
           "pageUrl": "https://tvwiki28.site/drama/3969/406782411"
         }
       ],
-      "tvwikiRank": 50
+      "tvwikiRank": 51
     },
     {
       "id": "tvwiki-drama-4131",
@@ -59016,7 +59016,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/tNqYz2z3rRxNseKcMize9SAp3wS.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4131/406782158",
       "episodes": [
         {
@@ -59090,7 +59090,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4131/406782158"
         }
       ],
-      "tvwikiRank": 51
+      "tvwikiRank": 52
     },
     {
       "id": "tvwiki-drama-4147",
@@ -59145,7 +59145,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4147/406781854"
         }
       ],
-      "tvwikiRank": 52
+      "tvwikiRank": 53
     },
     {
       "id": "tvwiki-drama-3777",
@@ -59156,7 +59156,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/file/drama/1522e779289595684fa70cf0b2fe436c74acf58d.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/3777/406781623",
       "episodes": [
         {
@@ -59770,7 +59770,7 @@
           "pageUrl": "https://tvwiki28.site/drama/3777/406781623"
         }
       ],
-      "tvwikiRank": 53
+      "tvwikiRank": 54
     },
     {
       "id": "tvwiki-drama-4126",
@@ -59781,7 +59781,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/3655338f98c78ebe22017601982a6324e8ddeb2e.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4126/406780882",
       "episodes": [
         {
@@ -59855,7 +59855,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4126/406780882"
         }
       ],
-      "tvwikiRank": 54
+      "tvwikiRank": 55
     },
     {
       "id": "tvwiki-drama-3607",
@@ -59866,7 +59866,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/file/drama/8ec4183be2ff257e2a2c24eb32cdd772a0bd4788.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/3607/406780199",
       "episodes": [
         {
@@ -59900,7 +59900,7 @@
           "pageUrl": "https://tvwiki28.site/drama/3607/406780199"
         }
       ],
-      "tvwikiRank": 55
+      "tvwikiRank": 56
     },
     {
       "id": "tvwiki-drama-3800",
@@ -59911,7 +59911,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/ca290f7747a0c102312f1c6bb825f670c190eb03.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/3800/406780060",
       "episodes": [
         {
@@ -59975,7 +59975,7 @@
           "pageUrl": "https://tvwiki28.site/drama/3800/406780060"
         }
       ],
-      "tvwikiRank": 56
+      "tvwikiRank": 57
     },
     {
       "id": "tvwiki-drama-4129",
@@ -59986,7 +59986,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/8d378b681e4bd114e37101e7faa065c3ac3d2c46.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4129/406779923",
       "episodes": [
         {
@@ -60050,7 +60050,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4129/406779923"
         }
       ],
-      "tvwikiRank": 57
+      "tvwikiRank": 58
     },
     {
       "id": "tvwiki-drama-4125",
@@ -60061,7 +60061,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/dyusVtoZ2h3RV6jbgTeqzRBMV7a.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4125/406779297",
       "episodes": [
         {
@@ -60105,7 +60105,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4125/406779297"
         }
       ],
-      "tvwikiRank": 58
+      "tvwikiRank": 59
     },
     {
       "id": "tvwiki-drama-4141",
@@ -60150,7 +60150,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4141/406778981"
         }
       ],
-      "tvwikiRank": 59
+      "tvwikiRank": 60
     },
     {
       "id": "tvwiki-drama-4140",
@@ -60195,7 +60195,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4140/406778975"
         }
       ],
-      "tvwikiRank": 60
+      "tvwikiRank": 61
     },
     {
       "id": "tvwiki-drama-4138",
@@ -60260,7 +60260,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4138/406777903"
         }
       ],
-      "tvwikiRank": 61
+      "tvwikiRank": 62
     },
     {
       "id": "tvwiki-drama-4113",
@@ -60271,7 +60271,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/593b7936901c6874752cc22d81dc45e679db8873.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4113/406776847",
       "episodes": [
         {
@@ -60335,7 +60335,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4113/406776847"
         }
       ],
-      "tvwikiRank": 62
+      "tvwikiRank": 63
     },
     {
       "id": "tvwiki-drama-4110",
@@ -60346,7 +60346,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/ec3d20bb954950fcdd8eb916f8b1ff612a225d95.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4110/406775855",
       "episodes": [
         {
@@ -60410,7 +60410,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4110/406775855"
         }
       ],
-      "tvwikiRank": 63
+      "tvwikiRank": 64
     },
     {
       "id": "tvwiki-drama-4105",
@@ -60421,7 +60421,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/wR7y2h0ccbaTnU5KpUjKIesflng.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4105/406775416",
       "episodes": [
         {
@@ -60485,7 +60485,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4105/406775416"
         }
       ],
-      "tvwikiRank": 64
+      "tvwikiRank": 65
     },
     {
       "id": "tvwiki-drama-4133",
@@ -60496,7 +60496,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/a09b4249c2bd702229898e3f7fa4bf57e7e37aba.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4133/406774401",
       "episodes": [
         {
@@ -60550,7 +60550,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4133/406774401"
         }
       ],
-      "tvwikiRank": 65
+      "tvwikiRank": 66
     },
     {
       "id": "tvwiki-drama-4121",
@@ -60561,7 +60561,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/nTBL5NMS5tKt2RxpkyNJbu63Dlm.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4121/406774316",
       "episodes": [
         {
@@ -60605,7 +60605,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4121/406774316"
         }
       ],
-      "tvwikiRank": 66
+      "tvwikiRank": 67
     },
     {
       "id": "tvwiki-drama-4098",
@@ -60616,7 +60616,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/tC7y1Ut98xH8Ovs1KhxRPMkwEmN.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4098/406773745",
       "episodes": [
         {
@@ -60680,7 +60680,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4098/406773745"
         }
       ],
-      "tvwikiRank": 67
+      "tvwikiRank": 68
     },
     {
       "id": "tvwiki-drama-3722",
@@ -60691,7 +60691,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/23d6d6c12a884cbccc1c0c2e8f5ce81a907e99ae.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/3722/406773438",
       "episodes": [
         {
@@ -61205,7 +61205,7 @@
           "pageUrl": "https://tvwiki28.site/drama/3722/406773438"
         }
       ],
-      "tvwikiRank": 68
+      "tvwikiRank": 69
     },
     {
       "id": "tvwiki-drama-4130",
@@ -61216,7 +61216,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/a49b7c3a908f6f0681b571fe3fd31724f3c107be.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4130/406773399",
       "episodes": [
         {
@@ -61280,7 +61280,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4130/406773399"
         }
       ],
-      "tvwikiRank": 69
+      "tvwikiRank": 70
     },
     {
       "id": "tvwiki-drama-4127",
@@ -61291,9 +61291,9 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/aLrGyfe2nbfM9PvtSYoKy5jEOJu.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4127/406770847",
-      "tvwikiRank": 70
+      "tvwikiRank": 71
     },
     {
       "id": "tvwiki-drama-4075",
@@ -61304,7 +61304,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/8e7148ed8f600d7c3d11cb75c8a19b5ae2218f42.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4075/406768779",
       "episodes": [
         {
@@ -61368,7 +61368,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4075/406768779"
         }
       ],
-      "tvwikiRank": 71
+      "tvwikiRank": 72
     },
     {
       "id": "tvwiki-drama-4118",
@@ -61379,7 +61379,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/01592bf6e1b785ade724ad68a5d54c6d4fb2a224.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4118/406768285",
       "episodes": [
         {
@@ -61393,7 +61393,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4118/406768285"
         }
       ],
-      "tvwikiRank": 72
+      "tvwikiRank": 73
     },
     {
       "id": "tvwiki-drama-4099",
@@ -61404,7 +61404,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/tFQobZkEwDQGn4n67lLle5p0F7e.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4099/406767973",
       "episodes": [
         {
@@ -61448,7 +61448,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4099/406767973"
         }
       ],
-      "tvwikiRank": 73
+      "tvwikiRank": 74
     },
     {
       "id": "tvwiki-drama-4081",
@@ -61459,7 +61459,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/eKJNWq4akdrviR9qEF6xPhzKQU.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4081/406767532",
       "episodes": [
         {
@@ -61513,7 +61513,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4081/406767532"
         }
       ],
-      "tvwikiRank": 74
+      "tvwikiRank": 75
     },
     {
       "id": "tvwiki-drama-4111",
@@ -61524,7 +61524,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/770a0e93f9493d24dac52227f8bdad544370c1fb.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4111/406766676",
       "episodes": [
         {
@@ -61548,7 +61548,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4111/406766676"
         }
       ],
-      "tvwikiRank": 75
+      "tvwikiRank": 76
     },
     {
       "id": "tvwiki-drama-4079",
@@ -61559,7 +61559,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/841f29b7f5902d0b40b0ac253ff99b5680f07d7d.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4079/406766598",
       "episodes": [
         {
@@ -61613,7 +61613,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4079/406766598"
         }
       ],
-      "tvwikiRank": 76
+      "tvwikiRank": 77
     },
     {
       "id": "tvwiki-drama-3679",
@@ -61624,7 +61624,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/476b14155f11bd34211218b0fba8e276aa6e5f9d.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/3679/406764622",
       "episodes": [
         {
@@ -61878,7 +61878,7 @@
           "pageUrl": "https://tvwiki28.site/drama/3679/406764622"
         }
       ],
-      "tvwikiRank": 77
+      "tvwikiRank": 78
     },
     {
       "id": "tvwiki-drama-3973",
@@ -61889,7 +61889,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/8b4931df04303ce86129777e520478fd92337b15.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/3973/406764372",
       "episodes": [
         {
@@ -61973,7 +61973,7 @@
           "pageUrl": "https://tvwiki28.site/drama/3973/406764372"
         }
       ],
-      "tvwikiRank": 78
+      "tvwikiRank": 79
     },
     {
       "id": "tvwiki-drama-4112",
@@ -61984,7 +61984,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/7b8YEvnwJGFC35B8VPRPdp8O5Ri.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4112/406764371",
       "episodes": [
         {
@@ -62028,7 +62028,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4112/406764371"
         }
       ],
-      "tvwikiRank": 79
+      "tvwikiRank": 80
     },
     {
       "id": "tvwiki-drama-4109",
@@ -62039,7 +62039,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/f82cf8fabf9c40f20ca9a32259e727590afb85ab.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4109/406763430",
       "episodes": [
         {
@@ -62093,7 +62093,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4109/406763430"
         }
       ],
-      "tvwikiRank": 80
+      "tvwikiRank": 81
     },
     {
       "id": "tvwiki-drama-4106",
@@ -62104,7 +62104,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/hwBQuhP9ntGR7nUL5DOE1vgpwpe.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4106/406763135",
       "episodes": [
         {
@@ -62158,7 +62158,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4106/406763135"
         }
       ],
-      "tvwikiRank": 81
+      "tvwikiRank": 82
     },
     {
       "id": "tvwiki-drama-4078",
@@ -62169,7 +62169,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/48f24018dfd91432ae64af65a584ea707e14156d.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4078/406760701",
       "episodes": [
         {
@@ -62198,7 +62198,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4078/406760701"
         }
       ],
-      "tvwikiRank": 82
+      "tvwikiRank": 83
     },
     {
       "id": "tvwiki-drama-3981",
@@ -62209,7 +62209,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/bd4b5730cc30c712963028ab3704efd1fb949d1b.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/3981/406760692",
       "episodes": [
         {
@@ -62273,7 +62273,7 @@
           "pageUrl": "https://tvwiki28.site/drama/3981/406760692"
         }
       ],
-      "tvwikiRank": 83
+      "tvwikiRank": 84
     },
     {
       "id": "tvwiki-drama-3971",
@@ -62284,7 +62284,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/1d5301e12b41c1da018ea0a560fcd0ea17d45cfb.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/3971/406759356",
       "episodes": [
         {
@@ -62348,7 +62348,7 @@
           "pageUrl": "https://tvwiki28.site/drama/3971/406759356"
         }
       ],
-      "tvwikiRank": 84
+      "tvwikiRank": 85
     },
     {
       "id": "tvwiki-drama-3592",
@@ -62359,7 +62359,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/file/drama/1f9e0c81eed715177d84a8cfb3460a8d51d0e066.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/3592/406758413",
       "episodes": [
         {
@@ -63063,7 +63063,7 @@
           "pageUrl": "https://tvwiki28.site/drama/3592/406758413"
         }
       ],
-      "tvwikiRank": 85
+      "tvwikiRank": 86
     },
     {
       "id": "tvwiki-drama-3956",
@@ -63074,7 +63074,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/96fd03d5acabaf01e500328cbed147d30486a600.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/3956/406757119",
       "episodes": [
         {
@@ -63138,7 +63138,7 @@
           "pageUrl": "https://tvwiki28.site/drama/3956/406757119"
         }
       ],
-      "tvwikiRank": 86
+      "tvwikiRank": 87
     },
     {
       "id": "tvwiki-drama-4080",
@@ -63149,7 +63149,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/xSSp3JHoZFxc69aeFtc9JTgVMeu.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4080/406755724",
       "episodes": [
         {
@@ -63183,7 +63183,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4080/406755724"
         }
       ],
-      "tvwikiRank": 87
+      "tvwikiRank": 88
     },
     {
       "id": "tvwiki-drama-4021",
@@ -63194,7 +63194,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/e3ecb9d044f9e5449577da5ffcf57ae88fc5bc91.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/4021/406755677",
       "episodes": [
         {
@@ -63238,7 +63238,7 @@
           "pageUrl": "https://tvwiki28.site/drama/4021/406755677"
         }
       ],
-      "tvwikiRank": 88
+      "tvwikiRank": 89
     },
     {
       "id": "tvwiki-drama-3898",
@@ -63322,8 +63322,7 @@
           "label": "14화",
           "pageUrl": "https://tvwiki28.site/drama/3898/406754802"
         }
-      ],
-      "tvwikiRank": 89
+      ]
     },
     {
       "id": "tvwiki-drama-3916",
@@ -64410,7 +64409,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/tv/thumb/tw_15148776030180.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 24,
+      "tvwikiRank": 26,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1703/406801608",
       "episodes": [
@@ -66425,7 +66424,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/85177534604085.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 0,
+      "tvwikiRank": 2,
       "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/931/406801755",
       "episodes": [
@@ -67235,8 +67234,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/517cabb8fdf1b8918f6bc50de3aae358680651f4.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 1,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 3,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/3761/406801750",
       "episodes": [
         {
@@ -67505,8 +67504,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/939e34e5ccec6cf1ff64a201e13434333b644f67.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 2,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 4,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/4116/406801738",
       "episodes": [
         {
@@ -67580,8 +67579,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/80d183221a449e489cd8f5cbdcbd87f4f8505e88.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 3,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 5,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/4082/406801737",
       "episodes": [
         {
@@ -67650,8 +67649,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/tv/thumb/tw_58552343199079.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 5,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 7,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1094/406801733",
       "episodes": [
         {
@@ -69665,8 +69664,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/ad1995e197a9be576bc6e9f85014c189b62717e5.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 6,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 8,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1944/406801723",
       "episodes": [
         {
@@ -70175,8 +70174,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/202f11f546495fafd59cf3f07a3a193e9b1653a5.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 8,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 10,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/3833/406801720",
       "episodes": [
         {
@@ -70706,7 +70705,7 @@
       "poster": "https://tvwiki28.site/data/peakl/thumb/28691571255432.jpg",
       "tvwikiPageStatus": "episode",
       "tvwikiRank": 89,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/455/406799974",
       "episodes": [
         {
@@ -72045,8 +72044,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/tv/thumb/tw_52458458864306.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 13,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 15,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1042/406801705",
       "episodes": [
         {
@@ -72765,8 +72764,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/6d3941c302f550097cc5ace0f089a4c2ffdc1adb.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 14,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 16,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1091/406801703",
       "episodes": [
         {
@@ -74560,8 +74559,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/tv/thumb/tw_96854644496866.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 15,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 17,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1067/406801702",
       "episodes": [
         {
@@ -76610,8 +76609,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/55400990609602b2a84917ba8969daa0f49ea3d6.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 17,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 19,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/468/406801700",
       "episodes": [
         {
@@ -78415,8 +78414,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/13271d8321109e3cf36ae7c67780f89d65a1acbb.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 19,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T09:30:20+00:00",
+      "tvwikiRank": 21,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/457/406801698",
       "episodes": [
         {
@@ -79690,7 +79689,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/tv/thumb/tw_11664694165591.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 18,
+      "tvwikiRank": 20,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1106/406801699",
       "episodes": [
@@ -81610,7 +81609,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/018d03ad47f544c36cbd987144aceed1d182057c.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 20,
+      "tvwikiRank": 22,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/3775/406801694",
       "episodes": [
@@ -83785,8 +83784,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/38947269876187.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 22,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T09:30:20+00:00",
+      "tvwikiRank": 24,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/473/406801620",
       "episodes": [
         {
@@ -85030,7 +85029,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/43328107600088.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 23,
+      "tvwikiRank": 25,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/3894/406801618",
       "episodes": [
@@ -86215,7 +86214,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/a443194f5fb065bd735663d7dbe97160d910b717.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 25,
+      "tvwikiRank": 27,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/3571/406801607",
       "episodes": [
@@ -86455,7 +86454,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/ef6a6312356b5fa8e2b1e221079bc05458c8f53e.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 26,
+      "tvwikiRank": 28,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/3830/406801596",
       "episodes": [
@@ -86595,7 +86594,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/eca9ed3bb00244070a8686cfd3aa07e5a274c560.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 27,
+      "tvwikiRank": 29,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1429/406801595",
       "episodes": [
@@ -88220,7 +88219,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/632b6a203a5ffeee820050e42f18ad2348470432.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 30,
+      "tvwikiRank": 32,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1088/406801575",
       "episodes": [
@@ -90235,7 +90234,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/e662f147ac2753a968d0c044ff525ad4dbfa26a4.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 31,
+      "tvwikiRank": 33,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/480/406801573",
       "episodes": [
@@ -91565,7 +91564,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/11b8809214a8ffdfbc835b3e302b4236dd30bd9e.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 33,
+      "tvwikiRank": 35,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/3884/406801570",
       "episodes": [
@@ -93995,7 +93994,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/963a8ee5f5cb2fbf58959e02845f0314dfa37cc8.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 35,
+      "tvwikiRank": 37,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/4139/406801510",
       "episodes": [
@@ -94060,7 +94059,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/cee6ac9014947963c11f496bc703637855afbfc5.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 36,
+      "tvwikiRank": 38,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/430/406801497",
       "episodes": [
@@ -96075,8 +96074,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/tv/thumb/tw_42138973213327.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 38,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 40,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1087/406801488",
       "episodes": [
         {
@@ -98090,8 +98089,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/80ec8a15cc0ded6ef410fd5cda6fe5df14de8e78.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 39,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 41,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1085/406801487",
       "episodes": [
         {
@@ -101140,7 +101139,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/34704941025119.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 40,
+      "tvwikiRank": 42,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/436/406801485",
       "episodes": [
@@ -102265,7 +102264,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/27855303006454.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 44,
+      "tvwikiRank": 46,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/438/406801370",
       "episodes": [
@@ -102915,8 +102914,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/45578754489034.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 45,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T09:30:20+00:00",
+      "tvwikiRank": 47,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/439/406801368",
       "episodes": [
         {
@@ -104115,7 +104114,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/eHE7FtfTRe3V445XLuwpWpd0O2G.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 43,
+      "tvwikiRank": 45,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/4136/406801372",
       "episodes": [
@@ -104280,8 +104279,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/fa01da60bfc0e0c6f0bf587ee9bbfbb213a3ab94.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 47,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 49,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1090/406801325",
       "episodes": [
         {
@@ -106295,7 +106294,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/6443ccc31b25c71ce7b7a51a0a199dcb404ae2b1.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 50,
+      "tvwikiRank": 52,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/3696/406801316",
       "episodes": [
@@ -107415,8 +107414,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/0655039bd28f858269a8c03cd0a0cedf755cadcb.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 56,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 58,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/550/406801306",
       "episodes": [
         {
@@ -108670,8 +108669,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/9b7c982e6bf7e2b0b8a17f88159c0da1a952164d.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 57,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 59,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/553/406801304",
       "episodes": [
         {
@@ -111970,8 +111969,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/983d4ae4a9f65c90a67ca6bc7245f68546357e2d.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 67,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 69,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1687/406801075",
       "episodes": [
         {
@@ -112970,7 +112969,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/18fb110ee3a114ff2516c13c5f6f344a2756a8a7.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 68,
+      "tvwikiRank": 70,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/988/406801074",
       "episodes": [
@@ -114240,8 +114239,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/364da5f4a49f5e83f4fd137ff1c8eff24c5bb81e.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 70,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 72,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1329/406801072",
       "episodes": [
         {
@@ -114820,8 +114819,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/800f4dfda05164c8e4d4b8088efa9683cc1a78f1.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 69,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T09:30:20+00:00",
+      "tvwikiRank": 71,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/454/406801073",
       "episodes": [
         {
@@ -116020,7 +116019,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/d2ecdca86aa73b296a72e8dec976c5c635f4335f.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 71,
+      "tvwikiRank": 73,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/4132/406801070",
       "episodes": [
@@ -116160,8 +116159,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/1085bd02dd02a65dbcdbb0c80f6a3516857e65e8.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 74,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 76,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/549/406801063",
       "episodes": [
         {
@@ -117380,7 +117379,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/73db5c75f0a32322fd0c35f7cb59e4f20397c1a6.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 76,
+      "tvwikiRank": 78,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/4078/406801015",
       "episodes": [
@@ -117521,7 +117520,7 @@
       "poster": "https://tvwiki28.site/data/peakl/thumb/79690636348269.jpg",
       "tvwikiPageStatus": "episode",
       "tvwikiRank": 83,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/517/406800057",
       "episodes": [
         {
@@ -118655,7 +118654,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/5347ef97bb58f3f1067ded169e9ff93403255844.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 75,
+      "tvwikiRank": 77,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/3818/406801031",
       "episodes": [
@@ -118815,20 +118814,15 @@
       "id": "tvwiki-ent-518",
       "category": "예능",
       "title": "TV 유치원",
-      "tvwikiPage": "https://tvwiki28.site/ent/518/406801014",
-      "sourceUrl": "https://tvwiki28.site/ent/518/406801014",
+      "tvwikiPage": "https://tvwiki28.site/ent/518/406801854",
+      "sourceUrl": "https://tvwiki28.site/ent/518/406801854",
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/54440030978435.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 77,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
-      "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/518/406801014",
+      "tvwikiRank": 0,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
+      "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/518/406801854",
       "episodes": [
-        {
-          "number": 2093,
-          "label": "2093화",
-          "pageUrl": "https://tvwiki28.site/ent/518/406386900"
-        },
         {
           "number": 2094,
           "label": "2094화",
@@ -120823,6 +120817,11 @@
           "number": 2497,
           "label": "2497화",
           "pageUrl": "https://tvwiki28.site/ent/518/406801014"
+        },
+        {
+          "number": 2498,
+          "label": "2498화",
+          "pageUrl": "https://tvwiki28.site/ent/518/406801854"
         }
       ]
     },
@@ -120890,7 +120889,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/9a7912a1e403187dcb27fbf918baf00942716720.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 80,
+      "tvwikiRank": 81,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/3568/406800962",
       "episodes": [
@@ -121280,7 +121279,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/e1449eba240b6e90998c0338f2ccb12a56f4a896.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 81,
+      "tvwikiRank": 82,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/4077/406800891",
       "episodes": [
@@ -121360,7 +121359,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/tv/thumb/tw_14862313728933.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 83,
+      "tvwikiRank": 84,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/986/406800889",
       "episodes": [
@@ -122800,8 +122799,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/a807c3d915bffabfcfae1436f74d6291c481ad2e.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 85,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 86,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1068/406800877",
       "episodes": [
         {
@@ -124835,7 +124834,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/538bcb36b70b28442eb518eb175d729971c3093d.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 86,
+      "tvwikiRank": 87,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/3529/406800874",
       "episodes": [
@@ -126285,7 +126284,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/b1d59d9bfc2b66a5e44c94fa3243114becc3c526.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 88,
+      "tvwikiRank": 89,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/2968/406800868",
       "episodes": [
@@ -127840,7 +127839,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/84df26f5f8e108d0eea479fa270a632d25b4d297.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 87,
+      "tvwikiRank": 88,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/987/406800869",
       "episodes": [
@@ -129726,7 +129725,7 @@
       "poster": "https://tvwiki28.site/data/peakl/thumb/10467041611735.jpg",
       "tvwikiPageStatus": "episode",
       "tvwikiRank": 89,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/544/406800865",
       "episodes": [
         {
@@ -137879,7 +137878,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/4f4a5581a81c9feaefa9458aa6dc9e8988a4b4b2.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 85,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/534/406800612",
       "episodes": [
@@ -140483,7 +140482,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/14529f25b034dc5891bc66f4e096217c5a0b394d.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1110/406800135",
       "episodes": [
         {
@@ -143121,7 +143120,7 @@
       "poster": "https://tvwiki28.site/data/peakl/thumb/65787178184998.jpg",
       "tvwikiPageStatus": "episode",
       "tvwikiRank": 87,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/502/406800121",
       "episodes": [
         {
@@ -145731,7 +145730,7 @@
       "poster": "https://tvwiki28.site/data/peakl/thumb/971c769cbe22bdf3733a3712dda5fc3b856088cc.webp",
       "tvwikiPageStatus": "episode",
       "tvwikiRank": 89,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1315/406800118",
       "episodes": [
         {
@@ -149856,7 +149855,7 @@
       "poster": "https://tvwiki28.site/data/peakl/thumb/beffad3ddbd682dd94bf188f503dab7afb5adcb8.webp",
       "tvwikiPageStatus": "episode",
       "tvwikiRank": 89,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/507/406800109",
       "episodes": [
         {
@@ -153621,8 +153620,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/83510162913737.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-27T09:30:20+00:00",
-      "tvwikiRank": 29,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
+      "tvwikiRank": 31,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/865/406801576",
       "episodes": [
         {
@@ -155076,7 +155075,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/upCwVnTr8vrdMGuMfkv4pfVidHn.jpg",
       "tvwikiPageStatus": "episode",
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
-      "tvwikiRank": 46,
+      "tvwikiRank": 48,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/3959/406801329",
       "episodes": [
         {
@@ -155533,7 +155532,7 @@
       "poster": "https://tvwiki28.site/data/peakl/thumb/eb69b1e21293c4870761c122e81383df56ac23d5.webp",
       "tvwikiPageStatus": "episode",
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
-      "tvwikiRank": 72,
+      "tvwikiRank": 74,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/3973/406801067",
       "episodes": [
         {
@@ -158449,7 +158448,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/171fd58282834028ec8941584760d948496a3678.png",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 348,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1363/406762436",
       "episodes": [
@@ -158851,7 +158850,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/cacca806d6385a3456d5f6678af9c14e7651079d.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 350,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1375/406761338",
       "episodes": [
@@ -169719,7 +169718,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/e48df89eaa31eff6da9d0d53964b91039b527b25.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 756,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1358/406630719",
       "episodes": [
@@ -171290,7 +171289,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/a256710fc4579c11e0187e7249a91ba2bcc41d25.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 839,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1360/406597555",
       "episodes": [
@@ -175402,7 +175401,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/819c4942fb445bf61b68112f8c2ce7292c9f8b73.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 951,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1344/406531789",
       "episodes": [
@@ -176333,7 +176332,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/45bd9f94892671ce25e1907e479851ec3ff96288.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 984,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1350/406513804",
       "episodes": [
@@ -176676,7 +176675,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/dd8b220cd68d52000497019b0f0d0bf44e9a4c39.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 999,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1376/406506121",
       "episodes": [
@@ -182734,7 +182733,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/04a14d076f87df6e2d3b23edfb303f74b46cfaf3.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1168,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1364/406383149",
       "episodes": [
@@ -182834,7 +182833,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/5184af14063f8714eeb00ab610b0282147e5429e.png",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1171,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1362/406381751",
       "episodes": [
@@ -183241,7 +183240,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/b6d56611ad9d0bf39c7d21c23c5b239e34b410e4.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1180,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1359/406380441",
       "episodes": [
@@ -183426,7 +183425,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/3fe15bca4d7ffb82d21e265e8f2cf33fa50204f1.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1184,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1382/406380191",
       "episodes": [
@@ -183703,7 +183702,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/aa92627adb873f65367c6718d061681437e5485a.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1191,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1365/406377672",
       "episodes": [
@@ -183768,7 +183767,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/ab0bc9eb4bac796cca8ffde275466c97734cd3f1.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1192,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1379/406377149",
       "episodes": [
@@ -184068,7 +184067,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/ac21c3d43c70e4c81be74ea0c78e8cfe67500e3d.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1197,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1383/406375886",
       "episodes": [
@@ -184291,7 +184290,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/a7def8fe93ec4463e3539fcb53234eb4e73cb676.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1201,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1381/406201963",
       "episodes": [
@@ -184466,7 +184465,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/1b6e9c91c1075e149006280391312f7e9e684c1c.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1205,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1351/406199719",
       "episodes": [
@@ -184653,7 +184652,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/f3944e27f6697ffd6eb0fdd35301b25251d25226.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1209,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1361/405598373",
       "episodes": [
@@ -184708,7 +184707,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/dfbb1fe95e2e067c88b5b6e4bc788075a46c8327.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1210,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1356/405597596",
       "episodes": [
@@ -184875,7 +184874,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/8359dfe8ef07eb2a7d34b110bfbc509cc11d54d5.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1215,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1384/405593385",
       "episodes": [
@@ -185272,7 +185271,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/6d4c1eb89c605306cd60f4df636959fa2a4d5e56.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1223,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1372/405591033",
       "episodes": [
@@ -185437,7 +185436,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/f9c333ba9790ec270f8d45a5fe19d0a2e2fdcdbe.png",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1225,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1345/405590392",
       "episodes": [
@@ -185574,7 +185573,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/af3ded23a5a3b9dae99995114d88ec31ba742d1d.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1230,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1346/405589228",
       "episodes": [
@@ -185806,7 +185805,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/66f7bbbf938a2c63fda05ed742f5da78f1959810.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1235,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1370/405588188",
       "episodes": [
@@ -185836,7 +185835,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1236,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1380/405588161",
       "episodes": [
@@ -185856,7 +185855,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/266723b69ac632338087ef0f4023f0b4e818719f.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1237,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1378/405588141"
     },
@@ -185924,7 +185923,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/c235acf0e937c84db4e3856a7ca4276e7346850f.png",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1239,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1374/405588082",
       "episodes": [
@@ -185956,7 +185955,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/500420c1d1ab04d259db9a0d8512fda44d2810ab.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1241,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1373/405588060",
       "episodes": [
@@ -186000,7 +185999,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/62140f09043f265a0caedf4458c451e56e8ba153.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1244,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1369/405587977",
       "episodes": [
@@ -186020,7 +186019,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/8cc5e173cb1de5b992df2c95b97bf58338d3525e.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1245,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1368/405587930",
       "episodes": [
@@ -186052,7 +186051,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1247,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1367/405587827",
       "episodes": [
@@ -186167,7 +186166,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1249,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1366/405587726",
       "episodes": [
@@ -186804,7 +186803,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/6e8e043af2fc55099e31a3e9f76da878b10c1baf.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1268,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1354/405586380",
       "episodes": [
@@ -186869,7 +186868,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/ad6a038a48d8999a2936007856ef885f2f767860.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1269,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1353/405586371",
       "episodes": [
@@ -186934,7 +186933,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/d424289eff5df83f37e3d43c6c49f3d76e9f200b.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1270,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1355/405586362",
       "episodes": [
@@ -187064,7 +187063,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/d070b75feef99a153855a1ef966f48259687dd78.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1272,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1352/405586258",
       "episodes": [
@@ -187144,7 +187143,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/cd87c00de68d0a5a2e0c5473cfa59a98f4b293a1.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1274,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1349/405585176",
       "episodes": [
@@ -187211,7 +187210,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/1568184c719cbaccd4b46dbef0c1fdf846a3a160.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1276,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1347/405584400",
       "episodes": [
@@ -187236,7 +187235,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/d97bb8482190b707b0462475ee534339e58a8b03.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1277,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/1342/405582895",
       "episodes": [
@@ -203921,7 +203920,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/90244366649249.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1971,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/136/21841",
       "episodes": [
@@ -203981,7 +203980,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/10810809572057.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiRank": 1972,
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/135/21825",
       "episodes": [
@@ -206720,7 +206719,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/be8def1856d3d304aff4e632764958703ee1c638.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12699/406800622",
       "episodes": [
         {
@@ -206784,7 +206783,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12699/406800622"
         }
       ],
-      "tvwikiRank": 12
+      "tvwikiRank": 14
     },
     {
       "id": "tvwiki-kr-35812",
@@ -207782,7 +207781,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/tBuaSpNvlRcHXbL5GonERovEFxR.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12802/406801724",
       "episodes": [
         {
@@ -207826,7 +207825,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12802/406801724"
         }
       ],
-      "tvwikiRank": 0
+      "tvwikiRank": 2
     },
     {
       "id": "tvwiki-drama-12713",
@@ -207837,7 +207836,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/eba2b883d06efe24391d4cb993c630973cdc4a5b.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12713/406801562",
       "episodes": [
         {
@@ -207901,7 +207900,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12713/406801562"
         }
       ],
-      "tvwikiRank": 3
+      "tvwikiRank": 5
     },
     {
       "id": "tvwiki-drama-12796",
@@ -207912,7 +207911,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12796/406801721",
       "episodes": [
         {
@@ -207956,7 +207955,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12796/406801721"
         }
       ],
-      "tvwikiRank": 1
+      "tvwikiRank": 3
     },
     {
       "id": "tvwiki-drama-12766",
@@ -207967,7 +207966,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/yT3JE6hh8yxDAbfZcHSSl1qFPQG.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12766/406801086",
       "episodes": [
         {
@@ -208021,7 +208020,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12766/406801086"
         }
       ],
-      "tvwikiRank": 10
+      "tvwikiRank": 12
     },
     {
       "id": "tvwiki-drama-12703",
@@ -208032,7 +208031,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/914481b3d8e27df633a109e4d9c5459d20a1cb70.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12703/406799297",
       "episodes": [
         {
@@ -208076,7 +208075,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12703/406799297"
         }
       ],
-      "tvwikiRank": 18
+      "tvwikiRank": 19
     },
     {
       "id": "tvwiki-drama-12758",
@@ -208087,7 +208086,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/uI1kQ1w6qmqF8cljpnd7AtcBE9J.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12758/406801065",
       "episodes": [
         {
@@ -208141,7 +208140,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12758/406801065"
         }
       ],
-      "tvwikiRank": 11
+      "tvwikiRank": 13
     },
     {
       "id": "tvwiki-drama-12748",
@@ -208152,7 +208151,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/oz3eIoEpmPqeu0qvaylynGbxCL5.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12748/406800088",
       "episodes": [
         {
@@ -208206,7 +208205,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12748/406800088"
         }
       ],
-      "tvwikiRank": 14
+      "tvwikiRank": 15
     },
     {
       "id": "tvwiki-drama-12709",
@@ -208217,7 +208216,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/rHgC4wYhpI8Vx7kSwA1OTvwQRh0.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12709/406793043",
       "episodes": [
         {
@@ -208261,7 +208260,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12709/406793043"
         }
       ],
-      "tvwikiRank": 29
+      "tvwikiRank": 30
     },
     {
       "id": "tvwiki-ent-7249",
@@ -208272,7 +208271,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/f85a65fbcfec0bc1eef8698261712cb88e8b5784.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 41,
+      "tvwikiRank": 43,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7249/406801483",
       "episodes": [
@@ -208362,7 +208361,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/41279171b0e12e2511c8b552de24ee4c7395007f.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 42,
+      "tvwikiRank": 44,
       "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7230/406801373",
       "episodes": [
@@ -208492,8 +208491,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/6fb91a3f31b39321ca1684ee25769ef1ed4f8ce7.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 62,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 64,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7229/406801151",
       "episodes": [
         {
@@ -208542,7 +208541,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/8dde8971af6e4091a67351622850da9bb62fadbf.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 60,
+      "tvwikiRank": 62,
       "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7231/406801274",
       "episodes": [
@@ -208607,7 +208606,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/93c91983c2d22c727a597ed9b35439951422e662.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 65,
+      "tvwikiRank": 67,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7245/406801099",
       "episodes": [
@@ -208642,8 +208641,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/0f08ec7fe41a4930e03356d35347523424af9fce.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 73,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 75,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/6238/406801066",
       "episodes": [
         {
@@ -208682,7 +208681,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/78fcd996b89f1fb36e99e8b9d3ee66d144952826.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 78,
+      "tvwikiRank": 79,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7243/406801002",
       "episodes": [
@@ -208717,7 +208716,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/4572daa6ce2254e47b3fc9d129a1abebfb5c610f.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 84,
+      "tvwikiRank": 85,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/4307/406800884",
       "episodes": [
@@ -208757,7 +208756,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/76cd61aef4ba052edf7579169fce14336d81a9e5.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 82,
+      "tvwikiRank": 83,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7241/406800890",
       "episodes": [
@@ -209171,8 +209170,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/2d9942681f0a5532788edb81ea8ba287926ecda5.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 7,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
+      "tvwikiRank": 9,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/4243/406801722",
       "episodes": [
         {
@@ -209216,7 +209215,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/ac9e6b2eb356fd30366ab070e5c4a425e8baba32.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 10,
+      "tvwikiRank": 12,
       "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7232/406801708",
       "episodes": [
@@ -209256,7 +209255,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/2ce729a85bf40dc56e6007a3a94a1642cc37c272.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 16,
+      "tvwikiRank": 18,
       "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7251/406801701",
       "episodes": [
@@ -209361,14 +209360,14 @@
       "id": "tvwiki-ent-7256",
       "category": "예능",
       "title": "솔로라서2",
-      "tvwikiPage": "https://tvwiki28.site/ent/7256/406800123",
-      "sourceUrl": "https://tvwiki28.site/ent/7256/406800123",
+      "tvwikiPage": "https://tvwiki28.site/ent/7256/406801845",
+      "sourceUrl": "https://tvwiki28.site/ent/7256/406801845",
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/062e139e39d842da870884874e35421776916f3b.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 86,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
-      "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7256/406800123",
+      "tvwikiRank": 1,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
+      "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7256/406801845",
       "episodes": [
         {
           "number": 1,
@@ -209384,6 +209383,11 @@
           "number": 3,
           "label": "3화",
           "pageUrl": "https://tvwiki28.site/ent/7256/406800123"
+        },
+        {
+          "number": 4,
+          "label": "4화",
+          "pageUrl": "https://tvwiki28.site/ent/7256/406801845"
         }
       ]
     },
@@ -209434,13 +209438,13 @@
       "id": "tvwiki-drama-12826",
       "category": "드라마",
       "title": "두번째 시그널",
-      "tvwikiPage": "https://tvwiki28.site/drama/12826/406800621",
-      "sourceUrl": "https://tvwiki28.site/drama/12826/406800621",
+      "tvwikiPage": "https://tvwiki28.site/drama/12826/406801855",
+      "sourceUrl": "https://tvwiki28.site/drama/12826/406801855",
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/083d62647b3773649c7dc9767e6e0132d01d8c4d.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
-      "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12826/406800621",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
+      "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12826/406801855",
       "episodes": [
         {
           "number": 1,
@@ -209476,9 +209480,14 @@
           "number": 7,
           "label": "7화",
           "pageUrl": "https://tvwiki28.site/drama/12826/406800621"
+        },
+        {
+          "number": 8,
+          "label": "8화",
+          "pageUrl": "https://tvwiki28.site/drama/12826/406801855"
         }
       ],
-      "tvwikiRank": 13
+      "tvwikiRank": 0
     },
     {
       "id": "tvwiki-movie-36963",
@@ -209850,7 +209859,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/9b3970ebd458b18b3235906f7da73ba5f53b031b.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 48,
+      "tvwikiRank": 50,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7260/406801322",
       "episodes": [
@@ -210035,7 +210044,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12853/406801281",
       "episodes": [
         {
@@ -210149,7 +210158,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12853/406801281"
         }
       ],
-      "tvwikiRank": 8
+      "tvwikiRank": 10
     },
     {
       "id": "tvwiki-drama-12852",
@@ -210160,7 +210169,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/c1c66d7a87bdf5274057b14748d4d40f22e342b3.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12852/406797821",
       "episodes": [
         {
@@ -210189,7 +210198,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12852/406797821"
         }
       ],
-      "tvwikiRank": 22
+      "tvwikiRank": 23
     },
     {
       "id": "tvwiki-kr-35916",
@@ -210211,7 +210220,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/c4d189bfb928d4fb19c3412f258a97daad920394.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 4,
+      "tvwikiRank": 6,
       "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7263/406801735",
       "episodes": [
@@ -210266,7 +210275,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/edalIVMZKcJnnV3fudistzIlrLB.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 83
+      "tvwikiRank": 87
     },
     {
       "id": "tvwiki-movie-37026",
@@ -210277,7 +210286,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/dcf69c562458051e56f9aca4c866741cacaf1ade.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 84
+      "tvwikiRank": 88
     },
     {
       "id": "tvwiki-movie-37023",
@@ -210288,7 +210297,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/yZ9vNEKOkd0GWWozsopW3SqflYQ.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 85
+      "tvwikiRank": 89
     },
     {
       "id": "tvwiki-movie-37022",
@@ -210298,8 +210307,7 @@
       "sourceUrl": "https://tvwiki28.site/movie/37022/406798396",
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/tHxagpGb5OoKXaW33Rq6bvqZP4e.jpg",
-      "tvwikiPageStatus": "episode",
-      "tvwikiRank": 86
+      "tvwikiPageStatus": "episode"
     },
     {
       "id": "tvwiki-movie-37021",
@@ -210309,8 +210317,7 @@
       "sourceUrl": "https://tvwiki28.site/movie/37021/406798393",
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/mkzbgDCdWYoN5WqbNwoM0q34lWt.jpg",
-      "tvwikiPageStatus": "episode",
-      "tvwikiRank": 87
+      "tvwikiPageStatus": "episode"
     },
     {
       "id": "tvwiki-movie-37020",
@@ -210320,8 +210327,7 @@
       "sourceUrl": "https://tvwiki28.site/movie/37020/406798392",
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/bKVscDx3dWrOwZuy0X1WMlOUNWN.jpg",
-      "tvwikiPageStatus": "episode",
-      "tvwikiRank": 88
+      "tvwikiPageStatus": "episode"
     },
     {
       "id": "tvwiki-movie-37015",
@@ -210331,8 +210337,7 @@
       "sourceUrl": "https://tvwiki28.site/movie/37015/406798355",
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/7ivFgYBIgtaTdtXxTgAxQ1nSr8Z.jpg",
-      "tvwikiPageStatus": "episode",
-      "tvwikiRank": 89
+      "tvwikiPageStatus": "episode"
     },
     {
       "id": "tvwiki-movie-37011",
@@ -210364,7 +210369,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/p6gWa1QnyJHjryfZLABIS7UnxlS.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 81
+      "tvwikiRank": 85
     },
     {
       "id": "tvwiki-movie-37030",
@@ -210375,7 +210380,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/1Ac3czGBfRcrNvhEWqw0RSfA8yO.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 82
+      "tvwikiRank": 86
     },
     {
       "id": "tvwiki-kr-35927",
@@ -210430,7 +210435,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/a151833e41b294ae02fe9c837b6279c5cadb0679.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 77
+      "tvwikiRank": 81
     },
     {
       "id": "tvwiki-movie-37040",
@@ -210441,7 +210446,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/hBpAozLANehQQnvTPcCHcKQt2vP.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 78
+      "tvwikiRank": 82
     },
     {
       "id": "tvwiki-movie-5892",
@@ -210452,7 +210457,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/24857655912454.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 79
+      "tvwikiRank": 83
     },
     {
       "id": "tvwiki-movie-37039",
@@ -210463,7 +210468,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/m7HZzrOftfRSg5PIpp1x1rJUTWe.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 80
+      "tvwikiRank": 84
     },
     {
       "id": "tvwiki-movie-37049",
@@ -210474,7 +210479,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/7271ee01d478089acc7887ca0c607fc7e3b398aa.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 71
+      "tvwikiRank": 75
     },
     {
       "id": "tvwiki-movie-37048",
@@ -210485,7 +210490,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/6b8d3aa28543f32845657e88e2f1c5e870b928c5.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 72
+      "tvwikiRank": 76
     },
     {
       "id": "tvwiki-movie-37047",
@@ -210496,7 +210501,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/jCo0WJZtVqAlNfgB4mthc5yGyuy.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 73
+      "tvwikiRank": 77
     },
     {
       "id": "tvwiki-movie-37046",
@@ -210507,7 +210512,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/oawjYX3KXRS6l8qSFf71ttScHB3.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 74
+      "tvwikiRank": 78
     },
     {
       "id": "tvwiki-movie-37044",
@@ -210518,7 +210523,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/9fllGHikTyVNQBmZjkhTMDqicjh.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 75
+      "tvwikiRank": 79
     },
     {
       "id": "tvwiki-movie-37043",
@@ -210529,7 +210534,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/91bb78dda680e22f6e9a9cfb25f4f0f791a9297b.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 76
+      "tvwikiRank": 80
     },
     {
       "id": "tvwiki-movie-37055",
@@ -210540,7 +210545,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/ceMT5i6aCdkm1cgAamJ6Fn2GTNE.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 70
+      "tvwikiRank": 74
     },
     {
       "id": "tvwiki-kr-35937",
@@ -210637,7 +210642,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/7e04e256775d497cce2cea848d121e0ac66d1329.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 60
+      "tvwikiRank": 64
     },
     {
       "id": "tvwiki-movie-37067",
@@ -210648,7 +210653,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/t6EaZtouqPKN89sn430GvGJIDmp.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 61
+      "tvwikiRank": 65
     },
     {
       "id": "tvwiki-movie-37066",
@@ -210659,7 +210664,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/xuBiGWUwVV44ogR7LFAgJWbfpqQ.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 62
+      "tvwikiRank": 66
     },
     {
       "id": "tvwiki-movie-37065",
@@ -210670,7 +210675,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/bHe6LtfH7yk9x2f4NxbGyGW4s49.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 63
+      "tvwikiRank": 67
     },
     {
       "id": "tvwiki-movie-37064",
@@ -210681,7 +210686,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/m9H2kNY89reVchfOCjJCd8pFxnX.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 64
+      "tvwikiRank": 68
     },
     {
       "id": "tvwiki-movie-37063",
@@ -210692,7 +210697,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/bsxiOOKC40HlhdIJYCUE2BkpJv0.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 65
+      "tvwikiRank": 69
     },
     {
       "id": "tvwiki-movie-37062",
@@ -210703,7 +210708,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/zxTQqW2BYaBjLIvdfkXNnVfpfB3.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 66
+      "tvwikiRank": 70
     },
     {
       "id": "tvwiki-movie-37061",
@@ -210714,7 +210719,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/iHPGrAesTiUoxe0OyZP2ckAVfVH.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 67
+      "tvwikiRank": 71
     },
     {
       "id": "tvwiki-movie-37060",
@@ -210725,7 +210730,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/ai2dVbvMnClilDn5OWks9uoW5lg.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 68
+      "tvwikiRank": 72
     },
     {
       "id": "tvwiki-movie-37059",
@@ -210736,7 +210741,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/hXwLT2DFU9FT0Z7l8rUKGaWRRWT.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 69
+      "tvwikiRank": 73
     },
     {
       "id": "tvwiki-kr-35939",
@@ -210758,7 +210763,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/5d8d4835ed5cf80f9de7713bade803bde2ac5093.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 64,
+      "tvwikiRank": 66,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7273/406801107",
       "episodes": [
@@ -210783,7 +210788,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/5foS6XG2girC6JF8iZWpxWRO0i0.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 57
+      "tvwikiRank": 61
     },
     {
       "id": "tvwiki-movie-37070",
@@ -210794,7 +210799,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 58
+      "tvwikiRank": 62
     },
     {
       "id": "tvwiki-movie-37069",
@@ -210805,7 +210810,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/31e9f74472cf7462f2f99c487d0be1d84134840d.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 59
+      "tvwikiRank": 63
     },
     {
       "id": "tvwiki-ent-7272",
@@ -210816,7 +210821,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/b23e6c7f035938f2ef0383248fc037d5aa83a7ae.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 66,
+      "tvwikiRank": 68,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7272/406801098",
       "episodes": [
@@ -210841,7 +210846,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/548fc6e0d7042742aabf66168fc4e5623ed6c7d8.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 56
+      "tvwikiRank": 60
     },
     {
       "id": "tvwiki-movie-37078",
@@ -210852,7 +210857,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/m7AgRea50I6AAtDuX0trrx6fxWs.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 54
+      "tvwikiRank": 58
     },
     {
       "id": "tvwiki-movie-37077",
@@ -210863,7 +210868,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/xWxp8FSYE2sWdAWOfXucpObBor3.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 55
+      "tvwikiRank": 59
     },
     {
       "id": "tvwiki-kr-36026",
@@ -211006,7 +211011,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/f3549bb573397f06ade778fbd86b5c808b0db1a8.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 49,
+      "tvwikiRank": 51,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7311/406801317",
       "episodes": [
@@ -211026,7 +211031,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/2d38ed1137b3214de070227cbb83639ce0bbb966.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 51,
+      "tvwikiRank": 53,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7276/406801314",
       "episodes": [
@@ -211051,7 +211056,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/5288236249b3263b7bbb844e35b6bb02c7a4dd8f.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 52,
+      "tvwikiRank": 54,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7310/406801311",
       "episodes": [
@@ -211076,7 +211081,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/6852332a6cd8e24005ecbbbb73870a99dfe9da7e.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 53,
+      "tvwikiRank": 55,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7275/406801310",
       "episodes": [
@@ -211101,7 +211106,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/3d287a706fce97878fa6f2c55a3a8d3753c8c2e9.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 54,
+      "tvwikiRank": 56,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7277/406801309",
       "episodes": [
@@ -211126,7 +211131,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/8bad30ca469f4f6bf247f6df07bace9408c3bd4c.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 55,
+      "tvwikiRank": 57,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7302/406801307",
       "episodes": [
@@ -211151,7 +211156,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/9f7538aa7cad8b9dcc91ee5410f5129ae6bd2dd1.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 58,
+      "tvwikiRank": 60,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7278/406801298",
       "episodes": [
@@ -211176,7 +211181,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/z1zcx9zrjDbzhdancj19MEbMfle.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 59,
+      "tvwikiRank": 61,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7312/406801285",
       "episodes": [
@@ -211201,7 +211206,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/11bc429118c41e9a93c6c62450ae409fba11af4e.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 61,
+      "tvwikiRank": 63,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7297/406801272",
       "episodes": [
@@ -211231,7 +211236,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/76c11f87f31d7832db1c9100f4e4ad31e229cf32.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 63,
+      "tvwikiRank": 65,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7307/406801149",
       "episodes": [
@@ -211394,8 +211399,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/2d5a08cf6c29d425683b585f80d9483d94cb8187.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 21,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T09:30:20+00:00",
+      "tvwikiRank": 23,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7295/406801687",
       "episodes": [
         {
@@ -211429,7 +211434,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/9e3696f999011a1caffc9457582ebe8bbe90bcd1.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 9,
+      "tvwikiRank": 11,
       "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7289/406801710",
       "episodes": [
@@ -211490,7 +211495,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/aae4a1b047f49e2dec72ff20e6f9292d70e1312e.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 34,
+      "tvwikiRank": 36,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7282/406801569",
       "episodes": [
@@ -211515,7 +211520,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/f9402bdedf196e4ef76e11ba854a7ad714117827.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 37,
+      "tvwikiRank": 39,
       "tvwikiEpisodeCheckedAt": "2026-12-27T21:07:04+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7281/406801493",
       "episodes": [
@@ -211660,7 +211665,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/b766698882f628ece0f92791d83e02e65839b8a6.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 10
+      "tvwikiRank": 14
     },
     {
       "id": "tvwiki-movie-37166",
@@ -211671,7 +211676,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/4RN5El3Pj2W4gpwgiAGLVfSJv2g.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 11
+      "tvwikiRank": 15
     },
     {
       "id": "tvwiki-movie-4168",
@@ -211682,7 +211687,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/7626171947845.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 12
+      "tvwikiRank": 16
     },
     {
       "id": "tvwiki-movie-37163",
@@ -211693,7 +211698,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/i63qiUzNlaZVuv793IoFX9khfNS.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 13
+      "tvwikiRank": 17
     },
     {
       "id": "tvwiki-movie-37162",
@@ -211704,7 +211709,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/oCH4q8hyjskCt3wPbmXE7p0uKkt.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 14
+      "tvwikiRank": 18
     },
     {
       "id": "tvwiki-movie-37155",
@@ -211715,7 +211720,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/xPdQMqxWnFwCKOIto8dBEorTtGR.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 15
+      "tvwikiRank": 19
     },
     {
       "id": "tvwiki-movie-37154",
@@ -211726,7 +211731,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/93c907d04fc349e46185946ecbd6e091dabed63c.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 16
+      "tvwikiRank": 20
     },
     {
       "id": "tvwiki-movie-37149",
@@ -211737,7 +211742,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/f82c017eef79772021770dd69140f4cf4166f282.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 17
+      "tvwikiRank": 21
     },
     {
       "id": "tvwiki-movie-37148",
@@ -211748,7 +211753,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/2wlzy9T4jsaFAqUtPQNwBj41DYN.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 18
+      "tvwikiRank": 22
     },
     {
       "id": "tvwiki-movie-37147",
@@ -211759,7 +211764,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/bc55b7838c5ed03c6862edb4420b5e730f992bf5.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 19
+      "tvwikiRank": 23
     },
     {
       "id": "tvwiki-movie-37146",
@@ -211770,7 +211775,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/lQSdW1623Cz3SfN2vJBUhXLK2e0.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 20
+      "tvwikiRank": 24
     },
     {
       "id": "tvwiki-movie-37145",
@@ -211781,7 +211786,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/A8O5HTESVgy3QBvcXQWV5wodo5o.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 21
+      "tvwikiRank": 25
     },
     {
       "id": "tvwiki-movie-37144",
@@ -211792,7 +211797,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/2uZTpe81LXs6Z0DPIvHP0Y8z7Dn.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 22
+      "tvwikiRank": 26
     },
     {
       "id": "tvwiki-movie-37143",
@@ -211803,7 +211808,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/38A2PmJ4gZszD9jkZrIKTof4l3c.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 23
+      "tvwikiRank": 27
     },
     {
       "id": "tvwiki-movie-37142",
@@ -211814,7 +211819,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/8it3tSXFbzleAeF2FJwGdEubWc6.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 24
+      "tvwikiRank": 28
     },
     {
       "id": "tvwiki-movie-37141",
@@ -211825,7 +211830,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/hzc9bRdbYnbqgzSZ5obGVSHsVT6.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 25
+      "tvwikiRank": 29
     },
     {
       "id": "tvwiki-movie-37140",
@@ -211836,7 +211841,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/gD3ud4YnNbY0GjOBOYLhPcqqeNy.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 26
+      "tvwikiRank": 30
     },
     {
       "id": "tvwiki-movie-37139",
@@ -211847,7 +211852,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/zkVSvorBqGic4g8axzliP5GDCmQ.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 27
+      "tvwikiRank": 31
     },
     {
       "id": "tvwiki-movie-37138",
@@ -211858,7 +211863,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/i28LNcqNB2hrZeUTh2FTpp1RURU.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 28
+      "tvwikiRank": 32
     },
     {
       "id": "tvwiki-movie-37136",
@@ -211869,7 +211874,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/88T9ko21AOMw7Et3RFZYn5Kubzw.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 29
+      "tvwikiRank": 33
     },
     {
       "id": "tvwiki-movie-37135",
@@ -211880,7 +211885,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/zDkaJgsPoSqa2cMe2hW2HAfyWwO.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 30
+      "tvwikiRank": 34
     },
     {
       "id": "tvwiki-movie-37131",
@@ -211891,7 +211896,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 31
+      "tvwikiRank": 35
     },
     {
       "id": "tvwiki-movie-37128",
@@ -211902,7 +211907,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/1e641b37743a96f2aaf4dfae6b72909f6e3a7520.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 32
+      "tvwikiRank": 36
     },
     {
       "id": "tvwiki-movie-37127",
@@ -211913,7 +211918,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/gDtqZNmguNwbOfCq8vPt3wD5gLf.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 33
+      "tvwikiRank": 37
     },
     {
       "id": "tvwiki-movie-37126",
@@ -211924,7 +211929,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/gQmOsU2hA0PrGvxGjzty1S2OO3H.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 34
+      "tvwikiRank": 38
     },
     {
       "id": "tvwiki-movie-37116",
@@ -211935,7 +211940,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/tUowhPLGPonkXHEuYJ6AUurgrAr.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 35
+      "tvwikiRank": 39
     },
     {
       "id": "tvwiki-movie-37118",
@@ -211946,7 +211951,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/619ca0fa6d4907c05a5d0302873f90192bd9565a.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 36
+      "tvwikiRank": 40
     },
     {
       "id": "tvwiki-movie-37114",
@@ -211957,7 +211962,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/eTcA1UKFhpKIyELXv4hOIUi8rX.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 37
+      "tvwikiRank": 41
     },
     {
       "id": "tvwiki-movie-37111",
@@ -211968,7 +211973,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/gKdj0W5hUMeIddXFASOs4PdaUJA.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 38
+      "tvwikiRank": 42
     },
     {
       "id": "tvwiki-movie-37110",
@@ -211979,7 +211984,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/3e622eae1539f82a3618c9d7ae4df9f9b9e87672.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 39
+      "tvwikiRank": 43
     },
     {
       "id": "tvwiki-movie-37108",
@@ -211990,7 +211995,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/hBJTJi0SH4avrBr7OQqBZuYPvmA.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 40
+      "tvwikiRank": 44
     },
     {
       "id": "tvwiki-movie-37107",
@@ -212001,7 +212006,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 41
+      "tvwikiRank": 45
     },
     {
       "id": "tvwiki-movie-37101",
@@ -212012,7 +212017,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/jZc7WWrhmVgFQ7TaOCv04NzMgaM.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 42
+      "tvwikiRank": 46
     },
     {
       "id": "tvwiki-movie-37100",
@@ -212023,7 +212028,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/sxLRt2u5xgUgkrIAPyE0KiiSVnX.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 43
+      "tvwikiRank": 47
     },
     {
       "id": "tvwiki-movie-37099",
@@ -212034,7 +212039,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/1mHxd9DQLVTLJzWQObgsuewn2kx.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 44
+      "tvwikiRank": 48
     },
     {
       "id": "tvwiki-movie-37098",
@@ -212045,7 +212050,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/rK4eU9ibMbawfj8jZ6EQ7UNKxxS.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 45
+      "tvwikiRank": 49
     },
     {
       "id": "tvwiki-movie-37093",
@@ -212056,7 +212061,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/mt6uZzy7DAsncHlGGzMsyNgLR6v.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 46
+      "tvwikiRank": 50
     },
     {
       "id": "tvwiki-movie-37090",
@@ -212067,7 +212072,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/63auy51uHqlHjQru2Fu25HLVUh2.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 47
+      "tvwikiRank": 51
     },
     {
       "id": "tvwiki-movie-37087",
@@ -212078,7 +212083,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/5de75c9bb624081a14e374cd5843fcd4f9491892.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 48
+      "tvwikiRank": 52
     },
     {
       "id": "tvwiki-movie-37086",
@@ -212089,7 +212094,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/2013563b2dabe023a0cd4e2999e6a076e2401ccf.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 49
+      "tvwikiRank": 53
     },
     {
       "id": "tvwiki-movie-37085",
@@ -212100,7 +212105,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/df2b13233fee6e99939ba215be7dcc411efb1cc9.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 50
+      "tvwikiRank": 54
     },
     {
       "id": "tvwiki-movie-37084",
@@ -212111,7 +212116,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/45pdMIHBlgK8I3tXFCmAal8DmsW.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 51
+      "tvwikiRank": 55
     },
     {
       "id": "tvwiki-movie-37082",
@@ -212122,7 +212127,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/i1vpLPnHVAZq1CyJlpVS8YI7a93.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 52
+      "tvwikiRank": 56
     },
     {
       "id": "tvwiki-movie-37081",
@@ -212133,7 +212138,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/cYnxwYJjtHp1wPUlQncGElz47PO.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 53
+      "tvwikiRank": 57
     },
     {
       "id": "tvwiki-drama-12848",
@@ -212144,7 +212149,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/ouDVIL2Jvh3kfiAzlg0YxGcg5cd.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12848/406801561",
       "episodes": [
         {
@@ -212158,7 +212163,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12848/406801561"
         }
       ],
-      "tvwikiRank": 4
+      "tvwikiRank": 6
     },
     {
       "id": "tvwiki-drama-12887",
@@ -212169,7 +212174,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/8f7bce264baa2364a301e6766498e373fab5dcbd.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12887/406801178",
       "episodes": [
         {
@@ -212193,7 +212198,7 @@
           "pageUrl": "https://tvwiki28.site/drama/12887/406801178"
         }
       ],
-      "tvwikiRank": 9
+      "tvwikiRank": 11
     },
     {
       "id": "tvwiki-kr-35925",
@@ -212215,7 +212220,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/20f6a89396a5cd944620e8e71f998f668ab42bdc.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 7
+      "tvwikiRank": 11
     },
     {
       "id": "tvwiki-movie-37173",
@@ -212226,7 +212231,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/sHiwX3sXVFoM5Hj8yfkysmMGs9p.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 8
+      "tvwikiRank": 12
     },
     {
       "id": "tvwiki-movie-37171",
@@ -212237,7 +212242,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/6rcVFsEwOyXsG0e7L9ql6KEPGJX.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 9
+      "tvwikiRank": 13
     },
     {
       "id": "tvwiki-ent-7318",
@@ -212248,7 +212253,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/b1e681a84f92e712f3c2227c988d5988833faaf3.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 32,
+      "tvwikiRank": 34,
       "tvwikiEpisodeCheckedAt": "2026-12-28T01:17:44+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7318/406801572",
       "episodes": [
@@ -212268,20 +212273,20 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/2e87c8a5179abfdc1e3761a684f1734e9dcf6e28.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 28,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T09:30:20+00:00",
+      "tvwikiRank": 30,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7313/406801577"
     },
     {
       "id": "tvwiki-movie-37176",
       "category": "영화",
-      "title": "고스트 솔저",
+      "title": "고스트 솔저: 피의 복수",
       "tvwikiPage": "https://tvwiki28.site/movie/37176/406801482",
       "sourceUrl": "https://tvwiki28.site/movie/37176/406801482",
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 6
+      "tvwikiRank": 10
     },
     {
       "id": "tvwiki-kr-36048",
@@ -212303,8 +212308,8 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/503bd162e6b56d8a8d90eca5b8d41779e6b37e48.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 79,
-      "tvwikiEpisodeCheckedAt": "2026-12-27T09:30:20+00:00",
+      "tvwikiRank": 80,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7319/406801001",
       "episodes": [
         {
@@ -212334,7 +212339,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/2ydO03AJxPw0RCcMHcD5uTpkOKl.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 1
+      "tvwikiRank": 5
     },
     {
       "id": "tvwiki-movie-37182",
@@ -212345,7 +212350,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/uUu8Bkno0gmoBHvmRMOBr7ptPXp.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 2
+      "tvwikiRank": 6
     },
     {
       "id": "tvwiki-movie-37181",
@@ -212356,7 +212361,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/z7ilT5rNN9kDo8JZmgyhM6ej2xv.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 3
+      "tvwikiRank": 7
     },
     {
       "id": "tvwiki-movie-37180",
@@ -212367,7 +212372,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/bi7SO5F4VyyGQTlxQirbH1dwKzW.jpg",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 4
+      "tvwikiRank": 8
     },
     {
       "id": "tvwiki-movie-37179",
@@ -212378,7 +212383,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/f6f796897072c2e3bfd9af276ebfaadd643625cb.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 5
+      "tvwikiRank": 9
     },
     {
       "id": "tvwiki-ent-7321",
@@ -212389,7 +212394,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/a20004e77e09ac1af3e804c0574e465f97a7005b.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 11,
+      "tvwikiRank": 13,
       "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7321/406801707",
       "episodes": [
@@ -212409,7 +212414,7 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://tvwiki28.site/data/peakl/thumb/d4bdca0507e4ccc14149a80223f15d05cfbaf3d8.webp",
       "tvwikiPageStatus": "episode",
-      "tvwikiRank": 12,
+      "tvwikiRank": 14,
       "tvwikiEpisodeCheckedAt": "2026-12-27T16:40:25+00:00",
       "tvwikiEpisodeLastPage": "https://tvwiki28.site/ent/7322/406801706",
       "episodes": [
@@ -212429,11 +212434,218 @@
       "sourceProvider": "TVWiki recent broadcast listing",
       "poster": "https://image.tmdb.org/t/p/w500/cHxc8v1GkzdjjhF2qnpG6wdXrOT.jpg",
       "tvwikiPageStatus": "episode",
+      "tvwikiRank": 4
+    },
+    {
+      "id": "tvwiki-movie-37205",
+      "category": "영화",
+      "title": "폭설 (2026)",
+      "tvwikiPage": "https://tvwiki28.site/movie/37205/406801856",
+      "sourceUrl": "https://tvwiki28.site/movie/37205/406801856",
+      "sourceProvider": "TVWiki recent broadcast listing",
+      "poster": "https://image.tmdb.org/t/p/w500/xiBYIFWBrLD7Z7jWrt0e7YLLmfC.jpg",
+      "tvwikiPageStatus": "episode",
       "tvwikiRank": 0
+    },
+    {
+      "id": "tvwiki-movie-37203",
+      "category": "영화",
+      "title": "돌핀: 나의 특별한 관찰기",
+      "tvwikiPage": "https://tvwiki28.site/movie/37203/406801843",
+      "sourceUrl": "https://tvwiki28.site/movie/37203/406801843",
+      "sourceProvider": "TVWiki recent broadcast listing",
+      "poster": "https://image.tmdb.org/t/p/w500/xye1J91GtNmz7Rpzdizp5OeqRd9.jpg",
+      "tvwikiPageStatus": "episode",
+      "tvwikiRank": 1
+    },
+    {
+      "id": "tvwiki-movie-37192",
+      "category": "영화",
+      "title": "아이스 워",
+      "tvwikiPage": "https://tvwiki28.site/movie/37192/406801838",
+      "sourceUrl": "https://tvwiki28.site/movie/37192/406801838",
+      "sourceProvider": "TVWiki recent broadcast listing",
+      "poster": "https://image.tmdb.org/t/p/w500/qGVHeoG4wrwQVfJB4FJ45AkS59g.jpg",
+      "tvwikiPageStatus": "episode",
+      "tvwikiRank": 2
+    },
+    {
+      "id": "tvwiki-movie-37191",
+      "category": "영화",
+      "title": "우먼 인 더 야드",
+      "tvwikiPage": "https://tvwiki28.site/movie/37191/406801810",
+      "sourceUrl": "https://tvwiki28.site/movie/37191/406801810",
+      "sourceProvider": "TVWiki recent broadcast listing",
+      "poster": "https://image.tmdb.org/t/p/w500/n0WS2TsNcS6dtaZKzxipyO7LuCJ.jpg",
+      "tvwikiPageStatus": "episode",
+      "tvwikiRank": 3
+    },
+    {
+      "id": "tvwiki-drama-12960",
+      "category": "드라마",
+      "title": "은둔고수 태백호",
+      "tvwikiPage": "https://tvwiki28.site/drama/12960/406801775",
+      "sourceUrl": "https://tvwiki28.site/drama/12960/406801775",
+      "sourceProvider": "TVWiki recent broadcast listing",
+      "poster": "https://image.tmdb.org/t/p/w500/wy4tFe99fsskL9gp3MQ4fdNrYKx.jpg",
+      "tvwikiPageStatus": "episode",
+      "tvwikiRank": 1,
+      "tvwikiEpisodeCheckedAt": "2026-12-28T08:53:07+00:00",
+      "tvwikiEpisodeLastPage": "https://tvwiki28.site/drama/12960/406801775",
+      "episodes": [
+        {
+          "number": 1,
+          "label": "1화",
+          "pageUrl": "https://tvwiki28.site/drama/12960/406801766"
+        },
+        {
+          "number": 2,
+          "label": "2화",
+          "pageUrl": "https://tvwiki28.site/drama/12960/406801767"
+        },
+        {
+          "number": 3,
+          "label": "3화",
+          "pageUrl": "https://tvwiki28.site/drama/12960/406801768"
+        },
+        {
+          "number": 4,
+          "label": "4화",
+          "pageUrl": "https://tvwiki28.site/drama/12960/406801769"
+        },
+        {
+          "number": 5,
+          "label": "5화",
+          "pageUrl": "https://tvwiki28.site/drama/12960/406801770"
+        },
+        {
+          "number": 6,
+          "label": "6화",
+          "pageUrl": "https://tvwiki28.site/drama/12960/406801771"
+        },
+        {
+          "number": 7,
+          "label": "7화",
+          "pageUrl": "https://tvwiki28.site/drama/12960/406801772"
+        },
+        {
+          "number": 8,
+          "label": "8화",
+          "pageUrl": "https://tvwiki28.site/drama/12960/406801773"
+        },
+        {
+          "number": 9,
+          "label": "9화",
+          "pageUrl": "https://tvwiki28.site/drama/12960/406801774"
+        },
+        {
+          "number": 10,
+          "label": "10화",
+          "pageUrl": "https://tvwiki28.site/drama/12960/406801775"
+        }
+      ]
     }
   ],
   "posterSourceNote": "Verified per-title cover URLs from public TVWiki listings, search results, and detail-page bo_v_poster. Missing or unavailable posters fall back to Wikimedia or a text cover; works with no verified match are not guessed.",
   "autoSyncHistory": [
+    {
+      "status": "partial",
+      "checkedAt": "2026-12-28T08:53:07+00:00",
+      "source": [
+        "TVWiki public movie list",
+        "TVWiki public Korean-film list",
+        "TVWiki public drama list",
+        "TVWiki public drama episode index",
+        "TVWiki public entertainment list",
+        "TVWiki public entertainment episode index"
+      ],
+      "newTitles": {
+        "영화": 4,
+        "한국영화": 0,
+        "드라마": 1,
+        "예능": 0
+      },
+      "tvwikiHost": "tvwiki28.site",
+      "migratedLinks": 0,
+      "newEpisodes": 13,
+      "newDramaEpisodes": 11,
+      "newEntertainmentEpisodes": 2,
+      "newEpisodeMetadata": 0,
+      "tvwikiKoreanMovieSync": {
+        "status": "ok",
+        "totalPages": 153,
+        "pagesFetched": 3,
+        "newTitles": 0,
+        "tvwikiLinked": 4574
+      },
+      "tvwikiRecentBoards": {
+        "영화": {
+          "status": "ok",
+          "sort": "recent_broadcast",
+          "pagesFetched": 3,
+          "itemsIndexed": 90,
+          "newTitles": 4
+        },
+        "드라마": {
+          "status": "ok",
+          "sort": "recent_broadcast",
+          "pagesFetched": 3,
+          "itemsIndexed": 90,
+          "newTitles": 1
+        },
+        "예능": {
+          "status": "ok",
+          "sort": "recent_broadcast",
+          "pagesFetched": 3,
+          "itemsIndexed": 90,
+          "newTitles": 0
+        }
+      },
+      "tvwikiEpisodeSync": {
+        "status": "ok",
+        "checkedAt": "2026-12-28T08:53:07+00:00",
+        "detailPagesChecked": 80,
+        "titlesWithEpisodeChanges": 2,
+        "newEpisodes": 11,
+        "episodeScanQueue": 10,
+        "parseWithoutEpisodeList": 0,
+        "fetchErrors": 0,
+        "reason": "",
+        "note": "Public TVWiki program episode links are checked; no media files or DRM bypass."
+      },
+      "tvwikiEntertainmentCatalog": {
+        "nextPage": 12,
+        "fullIndexedAt": "2026-12-16T11:47:25+00:00",
+        "schemaVersion": 3,
+        "status": "partial",
+        "checkedAt": "2026-12-28T08:53:07+00:00",
+        "source": "https://tvwiki28.site/ent",
+        "sort": "recent_broadcast",
+        "totalPages": 70,
+        "pagesFetched": 1,
+        "fullScanComplete": true,
+        "newTitles": 0,
+        "updatedProgramLinks": 2,
+        "totalLinked": 2101,
+        "note": "Only publicly listed TVWiki entertainment program links and posters are indexed.",
+        "reason": "Unexpected source redirect"
+      },
+      "tvwikiEntertainmentEpisodes": {
+        "status": "ok",
+        "checkedAt": "2026-12-28T08:53:07+00:00",
+        "detailPagesChecked": 80,
+        "titlesWithEpisodeChanges": 2,
+        "newEpisodes": 2,
+        "episodeScanQueue": 1861,
+        "parseWithoutEpisodeList": 0,
+        "fetchErrors": 0,
+        "reason": "",
+        "note": "Public TVWiki program episode links are checked; no media files or DRM bypass."
+      },
+      "tvwikiLinked": 7134,
+      "totalTitles": 7279,
+      "note": "Titles and episode buttons update only from current TVWiki public list links; failures are surfaced. No media downloads, invented episode URLs, or manual catalog entries."
+    },
     {
       "status": "partial",
       "checkedAt": "2026-12-28T01:17:44+00:00",
@@ -214687,109 +214899,11 @@
       "tvwikiLinked": 6980,
       "totalTitles": 7125,
       "note": "Titles and episode buttons update only from current TVWiki public list links; failures are surfaced. No media downloads, invented episode URLs, or manual catalog entries."
-    },
-    {
-      "status": "partial",
-      "checkedAt": "2026-12-12T10:35:30+00:00",
-      "source": [
-        "TVWiki public movie list",
-        "TVWiki public Korean-film list",
-        "TVWiki public drama list",
-        "TVWiki public drama episode index",
-        "TVWiki public entertainment list",
-        "TVWiki public entertainment episode index"
-      ],
-      "newTitles": {
-        "영화": 0,
-        "한국영화": 0,
-        "드라마": 0,
-        "예능": 0
-      },
-      "tvwikiHost": "tvwiki77.net",
-      "migratedLinks": 0,
-      "newEpisodes": 7,
-      "newDramaEpisodes": 0,
-      "newEntertainmentEpisodes": 7,
-      "newEpisodeMetadata": 0,
-      "tvwikiKoreanMovieSync": {
-        "status": "ok",
-        "totalPages": 152,
-        "pagesFetched": 3,
-        "newTitles": 0,
-        "tvwikiLinked": 4546
-      },
-      "tvwikiRecentBoards": {
-        "영화": {
-          "status": "ok",
-          "sort": "recent_broadcast",
-          "pagesFetched": 3,
-          "itemsIndexed": 90,
-          "newTitles": 0
-        },
-        "드라마": {
-          "status": "ok",
-          "sort": "recent_broadcast",
-          "pagesFetched": 3,
-          "itemsIndexed": 90,
-          "newTitles": 0
-        },
-        "예능": {
-          "status": "ok",
-          "sort": "recent_broadcast",
-          "pagesFetched": 3,
-          "itemsIndexed": 90,
-          "newTitles": 0
-        }
-      },
-      "tvwikiEpisodeSync": {
-        "status": "ok",
-        "checkedAt": "2026-12-12T10:35:30+00:00",
-        "detailPagesChecked": 80,
-        "titlesWithEpisodeChanges": 0,
-        "newEpisodes": 0,
-        "episodeScanQueue": 10,
-        "parseWithoutEpisodeList": 0,
-        "fetchErrors": 0,
-        "reason": "",
-        "note": "Public TVWiki program episode links are checked; no media files or DRM bypass."
-      },
-      "tvwikiEntertainmentCatalog": {
-        "nextPage": 10,
-        "fullIndexedAt": "2026-11-18T09:46:22+00:00",
-        "schemaVersion": 2,
-        "status": "partial",
-        "checkedAt": "2026-12-12T10:35:30+00:00",
-        "source": "https://tvwiki77.net/ent",
-        "sort": "recent_broadcast",
-        "totalPages": 69,
-        "pagesFetched": 1,
-        "fullScanComplete": false,
-        "newTitles": 0,
-        "updatedProgramLinks": 7,
-        "totalLinked": 2062,
-        "note": "Only publicly listed TVWiki entertainment program links and posters are indexed.",
-        "reason": "Unexpected source redirect"
-      },
-      "tvwikiEntertainmentEpisodes": {
-        "status": "ok",
-        "checkedAt": "2026-12-12T10:35:30+00:00",
-        "detailPagesChecked": 80,
-        "titlesWithEpisodeChanges": 7,
-        "newEpisodes": 7,
-        "episodeScanQueue": 1942,
-        "parseWithoutEpisodeList": 0,
-        "fetchErrors": 0,
-        "reason": "",
-        "note": "Public TVWiki program episode links are checked; no media files or DRM bypass."
-      },
-      "tvwikiLinked": 6969,
-      "totalTitles": 7114,
-      "note": "Titles and episode buttons update only from current TVWiki public list links; failures are surfaced. No media downloads, invented episode URLs, or manual catalog entries."
     }
   ],
   "autoSync": {
     "status": "partial",
-    "checkedAt": "2026-12-28T01:17:44+00:00",
+    "checkedAt": "2026-12-28T08:53:07+00:00",
     "source": [
       "TVWiki public movie list",
       "TVWiki public Korean-film list",
@@ -214799,16 +214913,16 @@
       "TVWiki public entertainment episode index"
     ],
     "newTitles": {
-      "영화": 0,
+      "영화": 4,
       "한국영화": 0,
-      "드라마": 0,
+      "드라마": 1,
       "예능": 0
     },
     "tvwikiHost": "tvwiki28.site",
     "migratedLinks": 0,
-    "newEpisodes": 0,
-    "newDramaEpisodes": 0,
-    "newEntertainmentEpisodes": 0,
+    "newEpisodes": 13,
+    "newDramaEpisodes": 11,
+    "newEntertainmentEpisodes": 2,
     "newEpisodeMetadata": 0,
     "tvwikiKoreanMovieSync": {
       "status": "ok",
@@ -214823,14 +214937,14 @@
         "sort": "recent_broadcast",
         "pagesFetched": 3,
         "itemsIndexed": 90,
-        "newTitles": 0
+        "newTitles": 4
       },
       "드라마": {
         "status": "ok",
         "sort": "recent_broadcast",
         "pagesFetched": 3,
         "itemsIndexed": 90,
-        "newTitles": 0
+        "newTitles": 1
       },
       "예능": {
         "status": "ok",
@@ -214842,10 +214956,10 @@
     },
     "tvwikiEpisodeSync": {
       "status": "ok",
-      "checkedAt": "2026-12-28T01:17:44+00:00",
+      "checkedAt": "2026-12-28T08:53:07+00:00",
       "detailPagesChecked": 80,
-      "titlesWithEpisodeChanges": 0,
-      "newEpisodes": 0,
+      "titlesWithEpisodeChanges": 2,
+      "newEpisodes": 11,
       "episodeScanQueue": 10,
       "parseWithoutEpisodeList": 0,
       "fetchErrors": 0,
@@ -214857,32 +214971,32 @@
       "fullIndexedAt": "2026-12-16T11:47:25+00:00",
       "schemaVersion": 3,
       "status": "partial",
-      "checkedAt": "2026-12-28T01:17:44+00:00",
+      "checkedAt": "2026-12-28T08:53:07+00:00",
       "source": "https://tvwiki28.site/ent",
       "sort": "recent_broadcast",
       "totalPages": 70,
       "pagesFetched": 1,
       "fullScanComplete": true,
       "newTitles": 0,
-      "updatedProgramLinks": 0,
+      "updatedProgramLinks": 2,
       "totalLinked": 2101,
       "note": "Only publicly listed TVWiki entertainment program links and posters are indexed.",
       "reason": "Unexpected source redirect"
     },
     "tvwikiEntertainmentEpisodes": {
       "status": "ok",
-      "checkedAt": "2026-12-28T01:17:44+00:00",
+      "checkedAt": "2026-12-28T08:53:07+00:00",
       "detailPagesChecked": 80,
-      "titlesWithEpisodeChanges": 0,
-      "newEpisodes": 0,
+      "titlesWithEpisodeChanges": 2,
+      "newEpisodes": 2,
       "episodeScanQueue": 1861,
       "parseWithoutEpisodeList": 0,
       "fetchErrors": 0,
       "reason": "",
       "note": "Public TVWiki program episode links are checked; no media files or DRM bypass."
     },
-    "tvwikiLinked": 7129,
-    "totalTitles": 7274,
+    "tvwikiLinked": 7134,
+    "totalTitles": 7279,
     "note": "Titles and episode buttons update only from current TVWiki public list links; failures are surfaced. No media downloads, invented episode URLs, or manual catalog entries."
   },
   "tvwikiKorSync": {
@@ -214890,7 +215004,7 @@
     "nextPage": 2,
     "status": "ok",
     "source": "https://tvwiki28.site/kor_movie",
-    "checkedAt": "2026-12-28T01:17:44+00:00",
+    "checkedAt": "2026-12-28T08:53:07+00:00",
     "totalPages": 153,
     "pagesFetched": 3,
     "scanNextPage": 2,
@@ -214910,14 +215024,14 @@
       "sort": "recent_broadcast",
       "pagesFetched": 3,
       "itemsIndexed": 90,
-      "newTitles": 0
+      "newTitles": 4
     },
     "드라마": {
       "status": "ok",
       "sort": "recent_broadcast",
       "pagesFetched": 3,
       "itemsIndexed": 90,
-      "newTitles": 0
+      "newTitles": 1
     },
     "예능": {
       "status": "ok",
@@ -214929,10 +215043,10 @@
   },
   "tvwikiEpisodeSync": {
     "status": "ok",
-    "checkedAt": "2026-12-28T01:17:44+00:00",
+    "checkedAt": "2026-12-28T08:53:07+00:00",
     "detailPagesChecked": 80,
-    "titlesWithEpisodeChanges": 0,
-    "newEpisodes": 0,
+    "titlesWithEpisodeChanges": 2,
+    "newEpisodes": 11,
     "episodeScanQueue": 10,
     "parseWithoutEpisodeList": 0,
     "fetchErrors": 0,
@@ -214944,24 +215058,24 @@
     "fullIndexedAt": "2026-12-16T11:47:25+00:00",
     "schemaVersion": 3,
     "status": "partial",
-    "checkedAt": "2026-12-28T01:17:44+00:00",
+    "checkedAt": "2026-12-28T08:53:07+00:00",
     "source": "https://tvwiki28.site/ent",
     "sort": "recent_broadcast",
     "totalPages": 70,
     "pagesFetched": 1,
     "fullScanComplete": true,
     "newTitles": 0,
-    "updatedProgramLinks": 0,
+    "updatedProgramLinks": 2,
     "totalLinked": 2101,
     "note": "Only publicly listed TVWiki entertainment program links and posters are indexed.",
     "reason": "Unexpected source redirect"
   },
   "tvwikiEntEpisodeSync": {
     "status": "ok",
-    "checkedAt": "2026-12-28T01:17:44+00:00",
+    "checkedAt": "2026-12-28T08:53:07+00:00",
     "detailPagesChecked": 80,
-    "titlesWithEpisodeChanges": 0,
-    "newEpisodes": 0,
+    "titlesWithEpisodeChanges": 2,
+    "newEpisodes": 2,
     "episodeScanQueue": 1861,
     "parseWithoutEpisodeList": 0,
     "fetchErrors": 0,
